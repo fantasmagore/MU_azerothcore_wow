@@ -1,0 +1,38 @@
+AzerothCore rev. bf7b54c899a7+ 2026-05-09 18:50:31 +0000 (master branch) (Win64, RelWithDebInfo, Static) (authserver)
+<Ctrl-C> to stop.
+
+   █████╗ ███████╗███████╗██████╗  ██████╗ ████████╗██╗  ██╗
+  ██╔══██╗╚══███╔╝██╔════╝██╔══██╗██╔═══██╗╚══██╔══╝██║  ██║
+  ███████║  ███╔╝ █████╗  ██████╔╝██║   ██║   ██║   ███████║
+  ██╔══██║ ███╔╝  ██╔══╝  ██╔══██╗██║   ██║   ██║   ██╔══██║
+  ██║  ██║███████╗███████╗██║  ██║╚██████╔╝   ██║   ██║  ██║
+  ╚═╝  ╚═╝╚══════╝╚══════╝╚═╝  ╚═╝ ╚═════╝    ╚═╝   ╚═╝  ╚═╝
+                                 ██████╗ ██████╗ ██████╗ ███████╗
+                                ██╔════╝██╔═══██╗██╔══██╗██╔════╝
+                                ██║     ██║   ██║██████╔╝█████╗
+                                ██║     ██║   ██║██╔══██╗██╔══╝
+                                ╚██████╗╚██████╔╝██║  ██║███████╗
+                                 ╚═════╝ ╚═════╝ ╚═╝  ╚═╝╚══════╝
+
+     AzerothCore 3.3.5a  -  www.azerothcore.org
+
+> Using configuration file       configs/authserver.conf
+> Using SSL version:             OpenSSL 3.6.2 7 Apr 2026 (library: OpenSSL 3.6.2 7 Apr 2026)
+> Using Boost version:           1.81.0
+ 
+Opening DatabasePool 'acore_auth'. Asynchronous connections: 1, synchronous connections: 1.
+MySQL client library: 8.4.9
+MySQL server ver: 8.4.9 
+Connected to MySQL database at 127.0.0.1
+MySQL client library: 8.4.9
+MySQL server ver: 8.4.9 
+Connected to MySQL database at 127.0.0.1
+DatabasePool 'acore_auth' opened successfully. 2 total connections running.
+ 
+Updating Auth database...
+>> Auth database is up-to-date! Containing 11 new and 1 archived updates.
+ 
+Started auth database connection pool.
+Loading IP Location Database...
+ 
+Added realm "Lemuria" at 71.72.35.110:58492.

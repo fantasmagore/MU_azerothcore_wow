@@ -1,0 +1,2119 @@
+Revision: AzerothCore rev. bf7b54c899a7+ 2026-05-09 18:50:31 +0000 (master branch) (Win64, RelWithDebInfo, Static)
+Date 1:6:2026. Time 19:54 
+//=====================================================
+*** Hardware ***
+Processor: AMD Ryzen 9 3900X 12-Core Processor            
+Number Of Processors: 24
+Physical Memory: 67010008 KB (Available: 36051412 KB)
+Commit Charge Limit: 92175832 KB
+
+*** Operation System ***
+Windows 10 Professional (Version 10.0, Build 26200)
+
+//=====================================================
+Exception code: C0000420 An assertion failure has occurred.
+
+Assertion message: 
+#----------------------------------------------------------------------#
+ 
+>> ABORTED
+
+# Location 'H:\WOW MU SERVER PROJECT\SERVER\azerothcore-wotlk\src\server\database\Database\MySQLConnection.cpp:634'
+# Function 'MySQLConnection::_HandleMySQLErrno'
+# Message 'Your database structure is not up to date. Please make sure you've executed all queries in the sql/updates folders.
+
+[1054] Unknown column 'def_rate' in 'field list''
+ 
+#----------------------------------------------------------------------#
+
+Fault address:  00007FF72359AC34 01:00000000014B9C34 H:\WOW MU SERVER PROJECT\BUILD\bin\RelWithDebInfo\worldserver.exe
+
+Registers:
+RAX:0000000000000000
+RBX:000000C7F470F160
+RCX:0000000000000000
+RDX:0000000000000000
+RSI:0000000000000000
+RDI:00000000C0000420
+R8: 000000C7F470F540
+R9: 000000C7F470F580
+R10:000001C91BAE0070
+R11:000000C7F470F580
+R12:000000C7F470F540
+R13:000000C7F470F2F0
+R14:000000000000027A
+R15:000001C900000001
+CS:RIP:0033:00007FFC4D28FE0A
+SS:RSP:002B:00000000F470F010  RBP:00000002
+DS:002B  ES:002B  FS:0053  GS:002B
+Flags:00000202
+
+Call stack:
+Address   Frame     Function      SourceFile
+00007FFC4D28FE0A  000000C7F470F100  RaiseException+8A
+00007FF7235FB385  000000C7F470F1B0  Acore::Abort+105  H:\WOW MU SERVER PROJECT\SERVER\azerothcore-wotlk\src\common\Debugging\Errors.cpp line 145
+00007FF72359AC34  000000C7F470F2A0  Acore::Abort<std::basic_string<char,std::char_traits<char>,std::allocator<char> > &,unsigned int &,char const * &>+B4  H:\WOW MU SERVER PROJECT\SERVER\azerothcore-wotlk\src\common\Debugging\Errors.h line 46
+00007FF7235A0077  000000C7F470F3E0  MySQLConnection::_HandleMySQLErrno+BB7  H:\WOW MU SERVER PROJECT\SERVER\azerothcore-wotlk\src\server\database\Database\MySQLConnection.cpp line 634
+00007FF7235A103E  000000C7F470F500  MySQLConnection::_Query+47E  H:\WOW MU SERVER PROJECT\SERVER\azerothcore-wotlk\src\server\database\Database\MySQLConnection.cpp line 340
+00007FF72359F3EA  000000C7F470F560  MySQLConnection::Query+4A  H:\WOW MU SERVER PROJECT\SERVER\azerothcore-wotlk\src\server\database\Database\MySQLConnection.cpp line 320
+00007FF72358A042  000000C7F470F5B0  DatabaseWorkerPool<WorldDatabaseConnection>::Query+32  H:\WOW MU SERVER PROJECT\SERVER\azerothcore-wotlk\src\server\database\Database\DatabaseWorkerPool.cpp line 186
+00007FF722187809  000000C7F470F780  LoadMUItems+79  H:\WOW MU SERVER PROJECT\SERVER\azerothcore-wotlk\modules\mod-mucore\src\mod_mucore.cpp line 986
+00007FF72218E0C9  000000C7F470F7B0  MUCoreWorldScript::OnStartup+9  H:\WOW MU SERVER PROJECT\SERVER\azerothcore-wotlk\modules\mod-mucore\src\mod_mucore.cpp line 3585
+00007FF722B1D41D  000000C7F470F7E0  ScriptMgr::OnStartup+2D  H:\WOW MU SERVER PROJECT\SERVER\azerothcore-wotlk\src\server\game\Scripting\ScriptDefines\WorldScript.cpp line 64
+00007FF7221574B5  000000C7F470FB50  main+21C5  H:\WOW MU SERVER PROJECT\SERVER\azerothcore-wotlk\src\server\apps\worldserver\Main.cpp line 387
+00007FF72377C13F  000000C7F470FB90  __scrt_common_main_seh+10F  D:\a\_work\1\s\src\vctools\crt\vcstartup\src\startup\exe_common.inl line 288
+00007FFC4ED4E957  000000C7F470FBC0  BaseThreadInitThunk+17
+00007FFC4FD2427C  000000C7F470FC10  RtlUserThreadStart+2C
+
+Call stack:
+Address   Frame     Function      SourceFile
+00007FFC4FE83BF4  000000C7F470D000  NtGetContextThread+14
+00007FFC4D2C0B2B  000000C7F470D030  GetThreadContext+B
+00007FF722167AA1  000000C7F470D560  WheatyExceptionReport::printTracesForAllThreads+C1  H:\WOW MU SERVER PROJECT\SERVER\azerothcore-wotlk\src\common\Debugging\WheatyExceptionReport.cpp line 582
+00007FF722164F1F  000000C7F470DBF0  WheatyExceptionReport::GenerateExceptionReport+35F  H:\WOW MU SERVER PROJECT\SERVER\azerothcore-wotlk\src\common\Debugging\WheatyExceptionReport.cpp line 693
+00007FF72216625D  000000C7F470DF10  WheatyExceptionReport::WheatyUnhandledExceptionFilter+30D  H:\WOW MU SERVER PROJECT\SERVER\azerothcore-wotlk\src\common\Debugging\WheatyExceptionReport.cpp line 209
+00007FFC4D2E16D3  000000C7F470E000  UnhandledExceptionFilter+1F3
+00007FFC4FE88C11  000000C7F470E030  strncpy+BC1
+00007FFC4FE41733  000000C7F470E0A0  __C_specific_handler+93
+00007FFC4FE863DF  000000C7F470E0D0  __chkstk+9F
+00007FFC4FD39497  000000C7F470E820  RtlLocateExtendedFeature+597
+00007FFC4FD90731  000000C7F470F000  RtlRaiseException+221
+00007FFC4D28FE0A  000000C7F470F100  RaiseException+8A
+00007FF7235FB385  000000C7F470F1B0  Acore::Abort+105  H:\WOW MU SERVER PROJECT\SERVER\azerothcore-wotlk\src\common\Debugging\Errors.cpp line 145
+00007FF72359AC34  000000C7F470F2A0  Acore::Abort<std::basic_string<char,std::char_traits<char>,std::allocator<char> > &,unsigned int &,char const * &>+B4  H:\WOW MU SERVER PROJECT\SERVER\azerothcore-wotlk\src\common\Debugging\Errors.h line 46
+00007FF7235A0077  000000C7F470F3E0  MySQLConnection::_HandleMySQLErrno+BB7  H:\WOW MU SERVER PROJECT\SERVER\azerothcore-wotlk\src\server\database\Database\MySQLConnection.cpp line 634
+00007FF7235A103E  000000C7F470F500  MySQLConnection::_Query+47E  H:\WOW MU SERVER PROJECT\SERVER\azerothcore-wotlk\src\server\database\Database\MySQLConnection.cpp line 340
+00007FF72359F3EA  000000C7F470F560  MySQLConnection::Query+4A  H:\WOW MU SERVER PROJECT\SERVER\azerothcore-wotlk\src\server\database\Database\MySQLConnection.cpp line 320
+00007FF72358A042  000000C7F470F5B0  DatabaseWorkerPool<WorldDatabaseConnection>::Query+32  H:\WOW MU SERVER PROJECT\SERVER\azerothcore-wotlk\src\server\database\Database\DatabaseWorkerPool.cpp line 186
+00007FF722187809  000000C7F470F780  LoadMUItems+79  H:\WOW MU SERVER PROJECT\SERVER\azerothcore-wotlk\modules\mod-mucore\src\mod_mucore.cpp line 986
+00007FF72218E0C9  000000C7F470F7B0  MUCoreWorldScript::OnStartup+9  H:\WOW MU SERVER PROJECT\SERVER\azerothcore-wotlk\modules\mod-mucore\src\mod_mucore.cpp line 3585
+00007FF722B1D41D  000000C7F470F7E0  ScriptMgr::OnStartup+2D  H:\WOW MU SERVER PROJECT\SERVER\azerothcore-wotlk\src\server\game\Scripting\ScriptDefines\WorldScript.cpp line 64
+00007FF7221574B5  000000C7F470FB50  main+21C5  H:\WOW MU SERVER PROJECT\SERVER\azerothcore-wotlk\src\server\apps\worldserver\Main.cpp line 387
+00007FF72377C13F  000000C7F470FB90  __scrt_common_main_seh+10F  D:\a\_work\1\s\src\vctools\crt\vcstartup\src\startup\exe_common.inl line 288
+00007FFC4ED4E957  000000C7F470FBC0  BaseThreadInitThunk+17
+00007FFC4FD2427C  000000C7F470FC10  RtlUserThreadStart+2C
+
+Call stack:
+Address   Frame     Function      SourceFile
+00007FFC4FE81DC4  000000C7F4DFF6B0  NtRemoveIoCompletion+14
+00007FFC4D2052CC  000000C7F4DFF710  GetQueuedCompletionStatus+6C
+00007FF72214972E  000000C7F4DFF7F0  boost::asio::detail::win_iocp_io_context::do_one+26E  H:\boost_1_81_0\boost\asio\detail\impl\win_iocp_io_context.ipp line 434
+00007FF7221521FE  000000C7F4DFF8B0  boost::asio::detail::win_iocp_io_context::run+DE  H:\boost_1_81_0\boost\asio\detail\impl\win_iocp_io_context.ipp line 204
+00007FF722152043  000000C7F4DFF910  Acore::Asio::IoContext::run+23  H:\WOW MU SERVER PROJECT\SERVER\azerothcore-wotlk\src\common\Asio\IoContext.h line 38
+00007FF72211E0FA  000000C7F4DFF940  std::thread::_Invoke<std::tuple<`main'::`42'::<lambda_6> >,0>+1A  C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\include\thread line 61
+00007FFC4C7537B0  000000C7F4DFF970  wcsrchr+150
+00007FFC4ED4E957  000000C7F4DFF9A0  BaseThreadInitThunk+17
+00007FFC4FD2427C  000000C7F4DFF9F0  RtlUserThreadStart+2C
+
+Call stack:
+Address   Frame     Function      SourceFile
+00007FFC4FE81DC4  000000C7F4EFF650  NtRemoveIoCompletion+14
+00007FFC4D2052CC  000000C7F4EFF6B0  GetQueuedCompletionStatus+6C
+00007FF72214972E  000000C7F4EFF790  boost::asio::detail::win_iocp_io_context::do_one+26E  H:\boost_1_81_0\boost\asio\detail\impl\win_iocp_io_context.ipp line 434
+00007FF7221521FE  000000C7F4EFF850  boost::asio::detail::win_iocp_io_context::run+DE  H:\boost_1_81_0\boost\asio\detail\impl\win_iocp_io_context.ipp line 204
+00007FF722152043  000000C7F4EFF8B0  Acore::Asio::IoContext::run+23  H:\WOW MU SERVER PROJECT\SERVER\azerothcore-wotlk\src\common\Asio\IoContext.h line 38
+00007FF72211E0FA  000000C7F4EFF8E0  std::thread::_Invoke<std::tuple<`main'::`42'::<lambda_6> >,0>+1A  C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\include\thread line 61
+00007FFC4C7537B0  000000C7F4EFF910  wcsrchr+150
+00007FFC4ED4E957  000000C7F4EFF940  BaseThreadInitThunk+17
+00007FFC4FD2427C  000000C7F4EFF990  RtlUserThreadStart+2C
+
+Call stack:
+Address   Frame     Function      SourceFile
+00007FFC4FE858F4  000000C7F4FFFCC0  NtWaitForAlertByThreadId+14
+00007FFC4FD6A08E  000000C7F4FFFD60  RtlSleepConditionVariableSRW+1DE
+00007FFC4D204FC8  000000C7F4FFFDA0  SleepConditionVariableSRW+38
+00007FFBA8F3765A  000000C7F4FFFDD0  _Cnd_wait+2A
+00007FF7235C6379  000000C7F4FFFE10  DatabaseWorker::WorkerThread+89  H:\WOW MU SERVER PROJECT\SERVER\azerothcore-wotlk\src\server\database\Database\DatabaseWorker.cpp line 43
+00007FF7235C5E2F  000000C7F4FFFE40  std::thread::_Invoke<std::tuple<void (__cdecl DatabaseWorker::*)(void),DatabaseWorker *>,0,1>+F  C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\include\thread line 61
+00007FFC4C7537B0  000000C7F4FFFE70  wcsrchr+150
+00007FFC4ED4E957  000000C7F4FFFEA0  BaseThreadInitThunk+17
+00007FFC4FD2427C  000000C7F4FFFEF0  RtlUserThreadStart+2C
+
+Call stack:
+Address   Frame     Function      SourceFile
+00007FFC4FE858F4  000000C7F50FFA70  NtWaitForAlertByThreadId+14
+00007FFC4FD6A08E  000000C7F50FFB10  RtlSleepConditionVariableSRW+1DE
+00007FFC4D204FC8  000000C7F50FFB50  SleepConditionVariableSRW+38
+00007FFBA8F3765A  000000C7F50FFB80  _Cnd_wait+2A
+00007FF7235C6379  000000C7F50FFBC0  DatabaseWorker::WorkerThread+89  H:\WOW MU SERVER PROJECT\SERVER\azerothcore-wotlk\src\server\database\Database\DatabaseWorker.cpp line 43
+00007FF7235C5E2F  000000C7F50FFBF0  std::thread::_Invoke<std::tuple<void (__cdecl DatabaseWorker::*)(void),DatabaseWorker *>,0,1>+F  C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\include\thread line 61
+00007FFC4C7537B0  000000C7F50FFC20  wcsrchr+150
+00007FFC4ED4E957  000000C7F50FFC50  BaseThreadInitThunk+17
+00007FFC4FD2427C  000000C7F50FFCA0  RtlUserThreadStart+2C
+
+Call stack:
+Address   Frame     Function      SourceFile
+00007FFC4FE858F4  000000C7F51FFD80  NtWaitForAlertByThreadId+14
+00007FFC4FD6A08E  000000C7F51FFE20  RtlSleepConditionVariableSRW+1DE
+00007FFC4D204FC8  000000C7F51FFE60  SleepConditionVariableSRW+38
+00007FFBA8F3765A  000000C7F51FFE90  _Cnd_wait+2A
+00007FF7235C6379  000000C7F51FFED0  DatabaseWorker::WorkerThread+89  H:\WOW MU SERVER PROJECT\SERVER\azerothcore-wotlk\src\server\database\Database\DatabaseWorker.cpp line 43
+00007FF7235C5E2F  000000C7F51FFF00  std::thread::_Invoke<std::tuple<void (__cdecl DatabaseWorker::*)(void),DatabaseWorker *>,0,1>+F  C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\include\thread line 61
+00007FFC4C7537B0  000000C7F51FFF30  wcsrchr+150
+00007FFC4ED4E957  000000C7F51FFF60  BaseThreadInitThunk+17
+00007FFC4FD2427C  000000C7F51FFFB0  RtlUserThreadStart+2C
+
+Call stack:
+Address   Frame     Function      SourceFile
+00007FFC4FE81D24  000000C7F52FFCA0  NtWaitForSingleObject+14
+00007FFC4D1FE40F  000000C7F52FFD40  WaitForSingleObjectEx+AF
+00007FF722151FD3  000000C7F52FFD70  boost::asio::detail::win_thread::func<boost::asio::detail::win_iocp_io_context::timer_thread_function>::run+33  H:\boost_1_81_0\boost\asio\detail\win_thread.hpp line 122
+00007FF722155095  000000C7F52FFDA0  boost::asio::detail::win_thread_function+25  H:\boost_1_81_0\boost\asio\detail\impl\win_thread.ipp line 127
+00007FFC4C7537B0  000000C7F52FFDD0  wcsrchr+150
+00007FFC4ED4E957  000000C7F52FFE00  BaseThreadInitThunk+17
+00007FFC4FD2427C  000000C7F52FFE50  RtlUserThreadStart+2C
+
+Call stack:
+Address   Frame     Function      SourceFile
+00007FFC4FE82324  000000C7F53FFB50  ZwDelayExecution+14
+00007FFC4FDF46D4  000000C7F53FFB80  RtlDelayExecution+34
+00007FFC4D23F341  000000C7F53FFC10  SleepEx+91
+00007FF722129CE4  000000C7F53FFC40  std::this_thread::sleep_until<std::chrono::steady_clock,std::chrono::duration<__int64,std::ratio<1,1000000000> > >+A4  C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\include\thread line 211
+00007FF722129C39  000000C7F53FFC70  std::this_thread::sleep_for<__int64,std::ratio<1,1000> >+19  C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\include\thread line 224
+00007FF723452513  000000C7F53FFCA0  AuctionHouseWorkerThread::Run+33  H:\WOW MU SERVER PROJECT\SERVER\azerothcore-wotlk\src\server\game\AuctionHouse\AuctionHouseSearcher.cpp line 50
+00007FF72344C83F  000000C7F53FFCD0  std::thread::_Invoke<std::tuple<void (__cdecl AuctionHouseWorkerThread::*)(void),AuctionHouseWorkerThread *>,0,1>+F  C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\include\thread line 61
+00007FFC4C7537B0  000000C7F53FFD00  wcsrchr+150
+00007FFC4ED4E957  000000C7F53FFD30  BaseThreadInitThunk+17
+00007FFC4FD2427C  000000C7F53FFD80  RtlUserThreadStart+2C
+
+Call stack:
+Address   Frame     Function      SourceFile
+00007FFC4FE858F4  000000C7F54FF6E0  NtWaitForAlertByThreadId+14
+00007FFC4FD6A08E  000000C7F54FF780  RtlSleepConditionVariableSRW+1DE
+00007FFC4D204FC8  000000C7F54FF7C0  SleepConditionVariableSRW+38
+00007FFBA8F3765A  000000C7F54FF7F0  _Cnd_wait+2A
+00007FF7232760D9  000000C7F54FF830  MapUpdater::WorkerThread+89  H:\WOW MU SERVER PROJECT\SERVER\azerothcore-wotlk\src\server\game\Maps\MapUpdater.cpp line 182
+00007FF723274FFF  000000C7F54FF860  std::thread::_Invoke<std::tuple<void (__cdecl MapUpdater::*)(void),MapUpdater *>,0,1>+F  C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\include\thread line 61
+00007FFC4C7537B0  000000C7F54FF890  wcsrchr+150
+00007FFC4ED4E957  000000C7F54FF8C0  BaseThreadInitThunk+17
+00007FFC4FD2427C  000000C7F54FF910  RtlUserThreadStart+2C
+
+Call stack:
+Address   Frame     Function      SourceFile
+00007FFC4FE81D24  000000C7F55FFAE0  NtWaitForSingleObject+14
+00007FFC4D1FE40F  000000C7F55FFB80  WaitForSingleObjectEx+AF
+00007FF722151FD3  000000C7F55FFBB0  boost::asio::detail::win_thread::func<boost::asio::detail::win_iocp_io_context::timer_thread_function>::run+33  H:\boost_1_81_0\boost\asio\detail\win_thread.hpp line 122
+00007FF722155095  000000C7F55FFBE0  boost::asio::detail::win_thread_function+25  H:\boost_1_81_0\boost\asio\detail\impl\win_thread.ipp line 127
+00007FFC4C7537B0  000000C7F55FFC10  wcsrchr+150
+00007FFC4ED4E957  000000C7F55FFC40  BaseThreadInitThunk+17
+00007FFC4FD2427C  000000C7F55FFC90  RtlUserThreadStart+2C
+
+Call stack:
+Address   Frame     Function      SourceFile
+00007FFC4FE81DC4  000000C7F56FF800  NtRemoveIoCompletion+14
+00007FFC4D2052CC  000000C7F56FF860  GetQueuedCompletionStatus+6C
+00007FF72214972E  000000C7F56FF940  boost::asio::detail::win_iocp_io_context::do_one+26E  H:\boost_1_81_0\boost\asio\detail\impl\win_iocp_io_context.ipp line 434
+00007FF722152234  000000C7F56FFA00  boost::asio::detail::win_iocp_io_context::run+114  H:\boost_1_81_0\boost\asio\detail\impl\win_iocp_io_context.ipp line 204
+00007FF722B32D8C  000000C7F56FFAE0  NetworkThread<WorldSocket>::Run+31C  H:\WOW MU SERVER PROJECT\SERVER\azerothcore-wotlk\src\server\shared\Network\NetworkThread.h line 184
+00007FF722B2A3C1  000000C7F56FFB10  std::thread::_Invoke<std::tuple<`NetworkThread<WorldSocket>::Start'::`2'::<lambda_1> >,0>+11  C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\include\thread line 61
+00007FFC4C7537B0  000000C7F56FFB40  wcsrchr+150
+00007FFC4ED4E957  000000C7F56FFB70  BaseThreadInitThunk+17
+00007FFC4FD2427C  000000C7F56FFBC0  RtlUserThreadStart+2C
+
+Call stack:
+Address   Frame     Function      SourceFile
+00007FFC4FE85954  000000C7F4AFF650  NtWaitForWorkViaWorkerFactory+14
+00007FFC4FD43C4E  000000C7F4AFF9B0  RtlSetThreadSubProcessTag+1AEE
+00007FFC4ED4E957  000000C7F4AFF9E0  BaseThreadInitThunk+17
+00007FFC4FD2427C  000000C7F4AFFA30  RtlUserThreadStart+2C
+
+Call stack:
+Address   Frame     Function      SourceFile
+00007FFC4FE85954  000000C7F4BFFAD0  NtWaitForWorkViaWorkerFactory+14
+00007FFC4FD43C4E  000000C7F4BFFE30  RtlSetThreadSubProcessTag+1AEE
+00007FFC4ED4E957  000000C7F4BFFE60  BaseThreadInitThunk+17
+00007FFC4FD2427C  000000C7F4BFFEB0  RtlUserThreadStart+2C
+========================
+Local Variables And Parameters
+
+Call stack:
+Address   Frame     Function      SourceFile
+00007FFC4D28FE0A  000000C7F470F100  RaiseException+8A
+
+00007FF7235FB385  000000C7F470F1B0  Acore::Abort+105  H:\WOW MU SERVER PROJECT\SERVER\azerothcore-wotlk\src\common\Debugging\Errors.cpp line 145
+	Parameter std::basic_string_view<char,std::char_traits<char> > file
+		char* _Mydata = <Unable to read memory>
+		unsigned int _Mysize = 0x8 <Unable to read memory>
+	Parameter unsigned int line = 0x0 <Unable to read memory>
+	Parameter std::basic_string_view<char,std::char_traits<char> > function
+		char* _Mydata = <Unable to read memory>
+		unsigned int _Mysize = 0x8 <Unable to read memory>
+	Parameter std::basic_string_view<char,std::char_traits<char> > fmtMessage
+		char* _Mydata = <Unable to read memory>
+		unsigned int _Mysize = 0x8 <Unable to read memory>
+	Local unsigned int[2] execeptionArgs
+		[0] = 0x1C90BD0B360
+		[1] = 0x7FF72359AC34
+	Local std::string formattedMessage = "
+#------------------------------------------..."
+
+00007FF72359AC34  000000C7F470F2A0  Acore::Abort<std::basic_string<char,std::char_traits<char>,std::allocator<char> > &,unsigned int &,char const * &>+B4  H:\WOW MU SERVER PROJECT\SERVER\azerothcore-wotlk\src\common\Debugging\Errors.h line 46
+	Parameter std::basic_string_view<char,std::char_traits<char> > fmt
+		char* _Mydata = <Unable to read memory>
+		unsigned int _Mysize = 0x8 <Unable to read memory>
+	Parameter std::string& <args_0> = "Your database structure is not up to date. P..."
+	Parameter unsigned int& <args_1> = 0x41E
+	Parameter char&* <args_2> = "Unknown column 'def_rate' in 'field list'"
+
+00007FF7235A0077  000000C7F470F3E0  MySQLConnection::_HandleMySQLErrno+BB7  H:\WOW MU SERVER PROJECT\SERVER\azerothcore-wotlk\src\server\database\Database\MySQLConnection.cpp line 634
+	Parameter unsigned int errNo = 0xC7F470F300
+	Parameter unsigned int errNo = 0x0
+	Parameter char* err = "Unknown column 'def_rate' in 'field list'"
+	Parameter char* err = "J;"
+	Local std::string str = "Your database structure is not up to date. P..."
+	Local unsigned int lErrno = 0x0 <Unable to read memory>
+
+00007FF7235A103E  000000C7F470F500  MySQLConnection::_Query+47E  H:\WOW MU SERVER PROJECT\SERVER\azerothcore-wotlk\src\server\database\Database\MySQLConnection.cpp line 340
+	Parameter MySQLField** pFields = NULL
+	Parameter unsigned int* pRowCount = 0x0
+	Parameter unsigned int* pFieldCount = 0x0
+	Parameter unsigned int* pFieldCount = 0x0
+	Local unsigned int lErrno = 0xC7F470F420
+
+00007FF72359F3EA  000000C7F470F560  MySQLConnection::Query+4A  H:\WOW MU SERVER PROJECT\SERVER\azerothcore-wotlk\src\server\database\Database\MySQLConnection.cpp line 320
+	Local MySQLConnection* this = <Unable to read memory>
+	Parameter std::basic_string_view<char,std::char_traits<char> > sql
+		char* _Mydata = <Unable to read memory>
+		unsigned int _Mysize = 0x8 <Unable to read memory>
+	Local MySQLField* fields = NULL
+	Local unsigned int rowCount = 0xC7F470F580
+	Local MySQLResult* result = NULL
+	Local unsigned int fieldCount = 0xC7F470F578
+
+00007FF72358A042  000000C7F470F5B0  DatabaseWorkerPool<WorldDatabaseConnection>::Query+32  H:\WOW MU SERVER PROJECT\SERVER\azerothcore-wotlk\src\server\database\Database\DatabaseWorkerPool.cpp line 186
+	Local DatabaseWorkerPool<WorldDatabaseConnection>* this = <Unable to read memory>
+	Local ResultSet* result = <Unable to read memory>
+
+00007FF722187809  000000C7F470F780  LoadMUItems+79  H:\WOW MU SERVER PROJECT\SERVER\azerothcore-wotlk\modules\mod-mucore\src\mod_mucore.cpp line 986
+	Local unsigned int count = 0xC7F470F650
+	Local std::shared_ptr<ResultSet> result
+		std::_Ptr_base<ResultSet>
+			ResultSet* _Ptr = 0x4
+				std::vector<QueryResultFieldMetadata,std::allocator<QueryResultFieldMetadata> > _fieldMetadata = 0x4
+				unsigned int _rowCount = 0x1C <Unable to read memory>
+				Field* _currentRow = <Unable to read memory>
+				unsigned int _fieldCount = 0x2C <Unable to read memory>
+				MySQLResult* _result = <Unable to read memory>
+				MySQLField* _fields = <Unable to read memory>
+			std::_Ref_count_base* _Rep = 0x7FF7238FD760
+				unsigned long _Uses = 0x72657364
+				unsigned long _Weaks = 0x2D726576
+	Local MUItemStats s
+		unsigned int entry = 0xF
+		unsigned int excEntry = 0x0
+		unsigned int muLevel = 0xE47C
+		unsigned int itemGroup = 0x0
+		unsigned int kindA = 0x0
+		unsigned int dmgMin = 0x0
+		unsigned int dmgMax = 0x0
+		unsigned int wizardry = 0x88B0
+		unsigned int atkSpeed = 0x4C88
+		unsigned int defense = 0x7FFC
+		unsigned int defRate = 0x0
+		unsigned int reqLevel = 0x12
+		unsigned int reqStr = 0x0
+		unsigned int reqAgi = 0x0
+		unsigned int reqInt = 0x0
+		unsigned int reqSta = 0x8F
+		unsigned int reqCmd = 0x0
+		unsigned int canExcellent = 0x0
+		unsigned int classMask = 0x2377B06E
+		unsigned int excDmgMin = 0x7FF7
+		unsigned int excDmgMax = 0x0
+		unsigned int excDefense = 0x90
+		unsigned int excWizardry = 0x0
+		unsigned int excDefRate = 0x0
+		unsigned int excReqStr = 0x0
+		unsigned int excReqAgi = 0xABCE
+		unsigned int excReqSta = 0x2211
+		unsigned int excReqInt = 0x7FF7
+		unsigned int excReqCmd = 0x0
+		bool isExcellent = 0x60
+		unsigned int setId = 0x7FF7
+	Local Field* f = <Unable to read memory>
+	Local MUItemStats exc
+		unsigned int entry = 0xF
+		unsigned int excEntry = 0x0
+		unsigned int muLevel = 0xE47C
+		unsigned int itemGroup = 0x0
+		unsigned int kindA = 0x0
+		unsigned int dmgMin = 0x0
+		unsigned int dmgMax = 0x0
+		unsigned int wizardry = 0xF790
+		unsigned int atkSpeed = 0xF470
+		unsigned int defense = 0xC7
+		unsigned int defRate = 0x0
+		unsigned int reqLevel = 0x4
+		unsigned int reqStr = 0x0
+		unsigned int reqAgi = 0x0
+		unsigned int reqInt = 0x0
+		unsigned int reqSta = 0xD760
+		unsigned int reqCmd = 0x238F
+		unsigned int canExcellent = 0xF7
+		unsigned int classMask = 0x100
+		unsigned int excDmgMin = 0x0
+		unsigned int excDmgMax = 0x0
+		unsigned int excDefense = 0xF
+		unsigned int excWizardry = 0x0
+		unsigned int excDefRate = 0x0
+		unsigned int excReqStr = 0x0
+		unsigned int excReqAgi = 0xE47C
+		unsigned int excReqSta = 0x0
+		unsigned int excReqInt = 0x0
+		unsigned int excReqCmd = 0x0
+		bool isExcellent = 0x90
+		unsigned int setId = 0xC7
+
+00007FF72218E0C9  000000C7F470F7B0  MUCoreWorldScript::OnStartup+9  H:\WOW MU SERVER PROJECT\SERVER\azerothcore-wotlk\modules\mod-mucore\src\mod_mucore.cpp line 3585
+	Local MUCoreWorldScript* this = 0xF989696ED628
+		WorldScript
+			ScriptObject
+				std::string _name = 0xF989696ED630 <Unable to read memory>
+				unsigned int _totalAvailableHooks = 0xF989696ED650 <Unable to read memory>
+
+00007FF722B1D41D  000000C7F470F7E0  ScriptMgr::OnStartup+2D  H:\WOW MU SERVER PROJECT\SERVER\azerothcore-wotlk\src\server\game\Scripting\ScriptDefines\WorldScript.cpp line 64
+	Local ScriptMgr* this = 0x20
+		unsigned int _scriptCount = 0x28 <Unable to read memory>
+		std::atomic<long> _scheduledScripts
+			std::_Atomic_integral_facade<long>
+				std::_Atomic_integral<long,4>
+					std::_Atomic_storage<long,4>
+						std::_Atomic_padded<long> _Storage = 0x2C <Unable to read memory>
+		<user defined>* _script_loader_callback = <Unable to read memory>
+		<user defined>* _modules_loader_callback = <Unable to read memory>
+
+00007FF7221574B5  000000C7F470FB50  main+21C5  H:\WOW MU SERVER PROJECT\SERVER\azerothcore-wotlk\src\server\apps\worldserver\Main.cpp line 387
+	Parameter int argc = 0xC7F470FB60
+	Parameter char** argv = NULL
+	Local std::shared_ptr<boost::dll::shared_library> winmm
+		std::_Ptr_base<boost::dll::shared_library>
+			boost::dll::shared_library* _Ptr = 0x1C95D8D3ED0
+				boost::dll::detail::shared_library_impl
+					HINSTANCE__* handle_ = 0x905A4D
+			std::_Ref_count_base* _Rep = 0x1C95D902910
+				unsigned long _Uses = 0x1
+				unsigned long _Weaks = 0x1
+	Local std::string pidFile = ""
+	Local int numThreads = 0x0 <Unable to read memory>
+	Local std::unique_ptr<AsyncAcceptor,std::default_delete<AsyncAcceptor> > raAcceptor
+		std::_Compressed_pair<std::default_delete<AsyncAcceptor>,AsyncAcceptor *,1> _Mypair
+			AsyncAcceptor* _Myval2 = NULL
+	Local boost::asio::basic_signal_set<boost::asio::any_io_executor> signals
+		initiate_async_wait
+			boost::asio::basic_signal_set<boost::asio::any_io_executor>* self_ = 0x1C95D8D94A0
+				initiate_async_wait
+					boost::asio::basic_signal_set<boost::asio::any_io_executor>* self_ = 0x7FF7238FCF68
+				boost::asio::detail::io_object_impl<boost::asio::detail::signal_set_service,boost::asio::any_io_executor> impl_ = 0x1C95D8D94A0
+		boost::asio::detail::io_object_impl<boost::asio::detail::signal_set_service,boost::asio::any_io_executor> impl_
+			implementation_type
+				boost::asio::detail::op_queue<boost::asio::detail::signal_op> queue_ = 0xC7F470FAC0
+				boost::asio::detail::signal_set_service::registration* signals_ = 0x1C95D90F0E0
+			boost::asio::detail::signal_set_service* service_ = 0x1C95D8D94A0
+				boost::asio::detail::execution_context_service_base<boost::asio::detail::signal_set_service>
+					boost::asio::execution_context::service
+						key
+							type_info* type_info_ = 0x7FF7238FCF68
+							boost::asio::execution_context::id* id_ = 0x48
+						boost::asio::execution_context::service::key key_ = 0x1C95D8D94A8
+						boost::asio::execution_context& owner_ = 0x1C95D933820
+						boost::asio::execution_context::service* next_ = 0x1C95D8BF510
+				registration
+					int signal_number_ = 0x238FCF68
+					boost::asio::detail::op_queue<boost::asio::detail::signal_op>* queue_ = 0x7FF724007BD0
+					unsigned int undelivered_ = 0x0
+					boost::asio::detail::signal_set_service::registration* next_in_table_ = 0x1C95D93C580
+					boost::asio::detail::signal_set_service::registration* prev_in_table_ = 0x1C95D8BF510
+					boost::asio::detail::signal_set_service::registration* next_in_set_ = 0x1C95D8BF510
+				implementation_type
+					boost::asio::detail::op_queue<boost::asio::detail::signal_op> queue_ = 0x1C95D8D94A0
+					boost::asio::detail::signal_set_service::registration* signals_ = NULL
+				signal_op_cancellation
+					boost::asio::detail::signal_set_service* service_ = 0x7FF7238FCF68
+					boost::asio::detail::signal_set_service::implementation_type* implementation_ = 0x7FF724007BD0
+				boost::asio::detail::win_iocp_io_context& scheduler_ = 0x1C95D8BF510
+				boost::asio::detail::signal_set_service::registration*[23] registrations_
+					[0] = NULL
+					[1] = NULL
+					[2] = 0x1C95D934120
+					[3] = NULL
+					[4] = NULL
+					[5] = NULL
+					[6] = NULL
+					[7] = NULL
+					[8] = NULL
+					[9] = NULL
+				boost::asio::detail::signal_set_service* next_ = NULL
+				boost::asio::detail::signal_set_service* prev_ = NULL
+			boost::asio::detail::signal_set_service::implementation_type implementation_
+				boost::asio::detail::op_queue<boost::asio::detail::signal_op> queue_ = 0xC7F470FAC8
+				boost::asio::detail::signal_set_service::registration* signals_ = 0x1C95D934120
+			boost::asio::any_io_executor executor_
+				boost::asio::execution::any_executor<boost::asio::execution::context_as_t<boost::asio::execution_context &>,boost::asio::execution::detail::blocking::never_t<0>,boost::asio::execution::prefer_only<boost::asio::execution::detail::blocking::possibly_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::outstanding_work::tracked_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::outstanding_work::untracked_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::relationship::fork_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::relationship::continuation_t<0> > >
+					boost::asio::execution::detail::any_executor_base
+						<user defined> unspecified_bool_type_t = 0xC7F470FAE0
+						object_fns
+							<user defined>* destroy = 0xC7F470FB10
+							<user defined>* copy = 0x1C95D93C580
+							<user defined>* move = 0xC7F470FB10
+							<user defined>* target = 0x7FF7238FE688
+						target_fns
+							<user defined>* target_type = 0xC7F470FB10
+							<user defined>* equal = 0x1C95D93C580
+							<user defined>* execute = 0xC7F470FB10
+							<user defined>* blocking_execute = 0x7FF7238FE688
+						object_type
+							unsigned int[24] data
+								[0] = 0x10
+								[1] = 0xFB
+								[2] = 0x70
+								[3] = 0xF4
+								[4] = 0xC7
+								[5] = 0x0
+								[6] = 0x0
+								[7] = 0x0
+								[8] = 0x80
+								[9] = 0xC5
+						boost::asio::aligned_storage<24,8>::type object_ = 0xC7F470FAE0
+						boost::asio::execution::detail::any_executor_base::object_fns* object_fns_ = 0x7FF7238FE688
+						void* target_ = 0xC7F470FAE0
+						boost::asio::execution::detail::any_executor_base::target_fns* target_fns_ = 0x7FF7238FE648
+					boost::asio::execution::detail::any_executor_base::prop_fns<boost::asio::execution::any_executor<boost::asio::execution::context_as_t<boost::asio::execution_context &>,boost::asio::execution::detail::blocking::never_t<0>,boost::asio::execution::prefer_only<boost::asio::execution::detail::blocking::possibly_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::outstanding_work::tracked_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::outstanding_work::untracked_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::relationship::fork_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::relationship::continuation_t<0> > > >* prop_fns_ = 0x7FF7238FE560
+					?$find_convertible_requirable_property@U?$never_t@$0A@@blocking@detail@execution@asio@boost@@
+						boost::asio::execution::detail::supportable_properties<0,void __cdecl(boost::asio::execution::context_as_t<boost::asio::execution_context &>,boost::asio::execution::detail::blocking::never_t<0>,boost::asio::execution::prefer_only<boost::asio::execution::detail::blocking::possibly_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::outstanding_work::tracked_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::outstanding_work::untracked_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::relationship::fork_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::relationship::continuation_t<0> >)>::find_convertible_requirable_property<boost::asio::execution::detail::blocking::never_t<0> >
+							boost::asio::execution::detail::supportable_properties<1,void __cdecl(boost::asio::execution::detail::blocking::never_t<0>,boost::asio::execution::prefer_only<boost::asio::execution::detail::blocking::possibly_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::outstanding_work::tracked_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::outstanding_work::untracked_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::relationship::fork_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::relationship::continuation_t<0> >)>::find_convertible_requirable_property<boost::asio::execution::detail::blocking::never_t<0> >
+					?$find_convertible_preferable_property@U?$possibly_t@$0A@@blocking@detail@execution@asio@boost@@
+						boost::asio::execution::detail::supportable_properties<0,void __cdecl(boost::asio::execution::context_as_t<boost::asio::execution_context &>,boost::asio::execution::detail::blocking::never_t<0>,boost::asio::execution::prefer_only<boost::asio::execution::detail::blocking::possibly_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::outstanding_work::tracked_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::outstanding_work::untracked_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::relationship::fork_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::relationship::continuation_t<0> >)>::find_convertible_preferable_property<boost::asio::execution::detail::blocking::possibly_t<0> >
+							boost::asio::execution::detail::supportable_properties<1,void __cdecl(boost::asio::execution::detail::blocking::never_t<0>,boost::asio::execution::prefer_only<boost::asio::execution::detail::blocking::possibly_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::outstanding_work::tracked_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::outstanding_work::untracked_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::relationship::fork_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::relationship::continuation_t<0> >)>::find_convertible_preferable_property<boost::asio::execution::detail::blocking::possibly_t<0> >
+								boost::asio::execution::detail::supportable_properties<2,void __cdecl(boost::asio::execution::prefer_only<boost::asio::execution::detail::blocking::possibly_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::outstanding_work::tracked_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::outstanding_work::untracked_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::relationship::fork_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::relationship::continuation_t<0> >)>::find_convertible_preferable_property<boost::asio::execution::detail::blocking::possibly_t<0> >
+					?$find_convertible_preferable_property@U?$tracked_t@$0A@@outstanding_work@detail@execution@asio@boost@@
+						boost::asio::execution::detail::supportable_properties<0,void __cdecl(boost::asio::execution::context_as_t<boost::asio::execution_context &>,boost::asio::execution::detail::blocking::never_t<0>,boost::asio::execution::prefer_only<boost::asio::execution::detail::blocking::possibly_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::outstanding_work::tracked_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::outstanding_work::untracked_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::relationship::fork_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::relationship::continuation_t<0> >)>::find_convertible_preferable_property<boost::asio::execution::detail::outstanding_work::tracked_t<0> >
+							boost::asio::execution::detail::supportable_properties<1,void __cdecl(boost::asio::execution::detail::blocking::never_t<0>,boost::asio::execution::prefer_only<boost::asio::execution::detail::blocking::possibly_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::outstanding_work::tracked_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::outstanding_work::untracked_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::relationship::fork_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::relationship::continuation_t<0> >)>::find_convertible_preferable_property<boost::asio::execution::detail::outstanding_work::tracked_t<0> >
+								boost::asio::execution::detail::supportable_properties<2,void __cdecl(boost::asio::execution::prefer_only<boost::asio::execution::detail::blocking::possibly_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::outstanding_work::tracked_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::outstanding_work::untracked_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::relationship::fork_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::relationship::continuation_t<0> >)>::find_convertible_preferable_property<boost::asio::execution::detail::outstanding_work::tracked_t<0> >
+									boost::asio::execution::detail::supportable_properties<3,void __cdecl(boost::asio::execution::prefer_only<boost::asio::execution::detail::outstanding_work::tracked_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::outstanding_work::untracked_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::relationship::fork_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::relationship::continuation_t<0> >)>::find_convertible_preferable_property<boost::asio::execution::detail::outstanding_work::tracked_t<0> >
+					?$find_convertible_preferable_property@U?$untracked_t@$0A@@outstanding_work@detail@execution@asio@boost@@
+						boost::asio::execution::detail::supportable_properties<0,void __cdecl(boost::asio::execution::context_as_t<boost::asio::execution_context &>,boost::asio::execution::detail::blocking::never_t<0>,boost::asio::execution::prefer_only<boost::asio::execution::detail::blocking::possibly_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::outstanding_work::tracked_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::outstanding_work::untracked_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::relationship::fork_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::relationship::continuation_t<0> >)>::find_convertible_preferable_property<boost::asio::execution::detail::outstanding_work::untracked_t<0> >
+							boost::asio::execution::detail::supportable_properties<1,void __cdecl(boost::asio::execution::detail::blocking::never_t<0>,boost::asio::execution::prefer_only<boost::asio::execution::detail::blocking::possibly_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::outstanding_work::tracked_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::outstanding_work::untracked_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::relationship::fork_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::relationship::continuation_t<0> >)>::find_convertible_preferable_property<boost::asio::execution::detail::outstanding_work::untracked_t<0> >
+								boost::asio::execution::detail::supportable_properties<2,void __cdecl(boost::asio::execution::prefer_only<boost::asio::execution::detail::blocking::possibly_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::outstanding_work::tracked_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::outstanding_work::untracked_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::relationship::fork_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::relationship::continuation_t<0> >)>::find_convertible_preferable_property<boost::asio::execution::detail::outstanding_work::untracked_t<0> >
+									boost::asio::execution::detail::supportable_properties<3,void __cdecl(boost::asio::execution::prefer_only<boost::asio::execution::detail::outstanding_work::tracked_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::outstanding_work::untracked_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::relationship::fork_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::relationship::continuation_t<0> >)>::find_convertible_preferable_property<boost::asio::execution::detail::outstanding_work::untracked_t<0> >
+										boost::asio::execution::detail::supportable_properties<4,void __cdecl(boost::asio::execution::prefer_only<boost::asio::execution::detail::outstanding_work::untracked_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::relationship::fork_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::relationship::continuation_t<0> >)>::find_convertible_preferable_property<boost::asio::execution::detail::outstanding_work::untracked_t<0> >
+					?$find_convertible_preferable_property@U?$fork_t@$0A@@relationship@detail@execution@asio@boost@@
+						boost::asio::execution::detail::supportable_properties<0,void __cdecl(boost::asio::execution::context_as_t<boost::asio::execution_context &>,boost::asio::execution::detail::blocking::never_t<0>,boost::asio::execution::prefer_only<boost::asio::execution::detail::blocking::possibly_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::outstanding_work::tracked_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::outstanding_work::untracked_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::relationship::fork_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::relationship::continuation_t<0> >)>::find_convertible_preferable_property<boost::asio::execution::detail::relationship::fork_t<0> >
+							boost::asio::execution::detail::supportable_properties<1,void __cdecl(boost::asio::execution::detail::blocking::never_t<0>,boost::asio::execution::prefer_only<boost::asio::execution::detail::blocking::possibly_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::outstanding_work::tracked_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::outstanding_work::untracked_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::relationship::fork_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::relationship::continuation_t<0> >)>::find_convertible_preferable_property<boost::asio::execution::detail::relationship::fork_t<0> >
+								boost::asio::execution::detail::supportable_properties<2,void __cdecl(boost::asio::execution::prefer_only<boost::asio::execution::detail::blocking::possibly_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::outstanding_work::tracked_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::outstanding_work::untracked_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::relationship::fork_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::relationship::continuation_t<0> >)>::find_convertible_preferable_property<boost::asio::execution::detail::relationship::fork_t<0> >
+									boost::asio::execution::detail::supportable_properties<3,void __cdecl(boost::asio::execution::prefer_only<boost::asio::execution::detail::outstanding_work::tracked_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::outstanding_work::untracked_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::relationship::fork_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::relationship::continuation_t<0> >)>::find_convertible_preferable_property<boost::asio::execution::detail::relationship::fork_t<0> >
+										boost::asio::execution::detail::supportable_properties<4,void __cdecl(boost::asio::execution::prefer_only<boost::asio::execution::detail::outstanding_work::untracked_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::relationship::fork_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::relationship::continuation_t<0> >)>::find_convertible_preferable_property<boost::asio::execution::detail::relationship::fork_t<0> >
+											boost::asio::execution::detail::supportable_properties<5,void __cdecl(boost::asio::execution::prefer_only<boost::asio::execution::detail::relationship::fork_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::relationship::continuation_t<0> >)>::find_convertible_preferable_property<boost::asio::execution::detail::relationship::fork_t<0> >
+					?$find_convertible_preferable_property@U?$continuation_t@$0A@@relationship@detail@execution@asio@boost@@
+						boost::asio::execution::detail::supportable_properties<0,void __cdecl(boost::asio::execution::context_as_t<boost::asio::execution_context &>,boost::asio::execution::detail::blocking::never_t<0>,boost::asio::execution::prefer_only<boost::asio::execution::detail::blocking::possibly_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::outstanding_work::tracked_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::outstanding_work::untracked_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::relationship::fork_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::relationship::continuation_t<0> >)>::find_convertible_preferable_property<boost::asio::execution::detail::relationship::continuation_t<0> >
+							boost::asio::execution::detail::supportable_properties<1,void __cdecl(boost::asio::execution::detail::blocking::never_t<0>,boost::asio::execution::prefer_only<boost::asio::execution::detail::blocking::possibly_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::outstanding_work::tracked_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::outstanding_work::untracked_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::relationship::fork_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::relationship::continuation_t<0> >)>::find_convertible_preferable_property<boost::asio::execution::detail::relationship::continuation_t<0> >
+								boost::asio::execution::detail::supportable_properties<2,void __cdecl(boost::asio::execution::prefer_only<boost::asio::execution::detail::blocking::possibly_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::outstanding_work::tracked_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::outstanding_work::untracked_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::relationship::fork_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::relationship::continuation_t<0> >)>::find_convertible_preferable_property<boost::asio::execution::detail::relationship::continuation_t<0> >
+									boost::asio::execution::detail::supportable_properties<3,void __cdecl(boost::asio::execution::prefer_only<boost::asio::execution::detail::outstanding_work::tracked_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::outstanding_work::untracked_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::relationship::fork_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::relationship::continuation_t<0> >)>::find_convertible_preferable_property<boost::asio::execution::detail::relationship::continuation_t<0> >
+										boost::asio::execution::detail::supportable_properties<4,void __cdecl(boost::asio::execution::prefer_only<boost::asio::execution::detail::outstanding_work::untracked_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::relationship::fork_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::relationship::continuation_t<0> >)>::find_convertible_preferable_property<boost::asio::execution::detail::relationship::continuation_t<0> >
+											boost::asio::execution::detail::supportable_properties<5,void __cdecl(boost::asio::execution::prefer_only<boost::asio::execution::detail::relationship::fork_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::relationship::continuation_t<0> >)>::find_convertible_preferable_property<boost::asio::execution::detail::relationship::continuation_t<0> >
+												boost::asio::execution::detail::supportable_properties<6,void __cdecl(boost::asio::execution::prefer_only<boost::asio::execution::detail::relationship::continuation_t<0> >)>::find_convertible_preferable_property<boost::asio::execution::detail::relationship::continuation_t<0> >
+	Local std::shared_ptr<std::thread> soapThread
+		std::_Ptr_base<std::thread>
+			std::thread* _Ptr = NULL
+			std::_Ref_count_base* _Rep = NULL
+	Local boost::system::error_code dllError
+		data
+			int val_ = 0x0 <Unable to read memory>
+			boost::system::error_category* cat_ = <Unable to read memory>
+		boost::system::error_code::data d1_
+			int val_ = 0x0 <Unable to read memory>
+			<user defined> cat_ = 0x8 <Unable to read memory>
+		unsigned int[16] d2_
+			[0] = 0x0 <Unable to read memory>
+			[1] = 0x1 <Unable to read memory>
+			[2] = 0x2 <Unable to read memory>
+			[3] = 0x3 <Unable to read memory>
+			[4] = 0x4 <Unable to read memory>
+			[5] = 0x5 <Unable to read memory>
+			[6] = 0x6 <Unable to read memory>
+			[7] = 0x7 <Unable to read memory>
+			[8] = 0x8 <Unable to read memory>
+			[9] = 0x9 <Unable to read memory>
+		unsigned int lc_flags_ = 0x10 <Unable to read memory>
+	Local int networkThreads = 0x0 <Unable to read memory>
+	Local std::filesystem::path configFile
+		std::basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t> > _Text
+			<user defined> _Released_buffer = 0xC7F470FA60
+			std::_Compressed_pair<std::allocator<wchar_t>,std::_String_val<std::_Simple_types<wchar_t> >,1> _Mypair
+				std::_String_val<std::_Simple_types<wchar_t> > _Myval2 = 0xC7F470FA60
+	Local boost::program_options::variables_map vm
+		boost::program_options::abstract_variables_map
+			boost::program_options::abstract_variables_map* m_next = NULL
+		std::map<std::basic_string<char,std::char_traits<char>,std::allocator<char> >,boost::program_options::variable_value,std::less<std::basic_string<char,std::char_traits<char>,std::allocator<char> > >,std::allocator<std::pair<std::basic_string<char,std::char_traits<char>,std::allocator<char> > const ,boost::program_options::variable_value> > >
+			std::_Tree<std::_Tmap_traits<std::basic_string<char,std::char_traits<char>,std::allocator<char> >,boost::program_options::variable_value,std::less<std::basic_string<char,std::char_traits<char>,std::allocator<char> > >,std::allocator<std::pair<std::basic_string<char,std::char_traits<char>,std::allocator<char> > const ,boost::program_options::variable_value> >,0> >
+				<user defined> value_compare = 0xC7F470F8E0
+				std::_Compressed_pair<std::less<std::basic_string<char,std::char_traits<char>,std::allocator<char> > >,std::_Compressed_pair<std::allocator<std::_Tree_node<std::pair<std::basic_string<char,std::char_traits<char>,std::allocator<char> > const ,boost::program_options::variable_value>,void *> >,std::_Tree_val<std::_Tree_simple_types<std::pair<std::basic_string<char,std::char_traits<char>,std::allocator<char> > const ,boost::program_options::variable_value> > >,1>,1> _Mypair = 0xC7F470F8E0
+			<user defined> value_compare = 0x5D8FF8E0
+		std::set<std::basic_string<char,std::char_traits<char>,std::allocator<char> >,std::less<std::basic_string<char,std::char_traits<char>,std::allocator<char> > >,std::allocator<std::basic_string<char,std::char_traits<char>,std::allocator<char> > > > m_final
+			std::_Tree<std::_Tset_traits<std::basic_string<char,std::char_traits<char>,std::allocator<char> >,std::less<std::basic_string<char,std::char_traits<char>,std::allocator<char> > >,std::allocator<std::basic_string<char,std::char_traits<char>,std::allocator<char> > >,0> >
+				std::_Compressed_pair<std::less<std::basic_string<char,std::char_traits<char>,std::allocator<char> > >,std::_Compressed_pair<std::allocator<std::_Tree_node<std::basic_string<char,std::char_traits<char>,std::allocator<char> >,void *> >,std::_Tree_val<std::_Tree_simple_types<std::basic_string<char,std::char_traits<char>,std::allocator<char> > > >,1>,1> _Mypair = 0xC7F470F8F0
+		std::map<std::basic_string<char,std::char_traits<char>,std::allocator<char> >,std::basic_string<char,std::char_traits<char>,std::allocator<char> >,std::less<std::basic_string<char,std::char_traits<char>,std::allocator<char> > >,std::allocator<std::pair<std::basic_string<char,std::char_traits<char>,std::allocator<char> > const ,std::basic_string<char,std::char_traits<char>,std::allocator<char> > > > > m_required
+			std::_Tree<std::_Tmap_traits<std::basic_string<char,std::char_traits<char>,std::allocator<char> >,std::basic_string<char,std::char_traits<char>,std::allocator<char> >,std::less<std::basic_string<char,std::char_traits<char>,std::allocator<char> > >,std::allocator<std::pair<std::basic_string<char,std::char_traits<char>,std::allocator<char> > const ,std::basic_string<char,std::char_traits<char>,std::allocator<char> > > >,0> >
+				<user defined> value_compare = 0xC7F470F900
+				std::_Compressed_pair<std::less<std::basic_string<char,std::char_traits<char>,std::allocator<char> > >,std::_Compressed_pair<std::allocator<std::_Tree_node<std::pair<std::basic_string<char,std::char_traits<char>,std::allocator<char> > const ,std::basic_string<char,std::char_traits<char>,std::allocator<char> > >,void *> >,std::_Tree_val<std::_Tree_simple_types<std::pair<std::basic_string<char,std::char_traits<char>,std::allocator<char> > const ,std::basic_string<char,std::char_traits<char>,std::allocator<char> > > > >,1>,1> _Mypair = 0xC7F470F900
+			<user defined> value_compare = 0xC7F470F900
+	Local std::shared_ptr<FreezeDetector> freezeDetector
+		std::_Ptr_base<FreezeDetector>
+			FreezeDetector* _Ptr = NULL
+			std::_Ref_count_base* _Rep = NULL
+	Local std::shared_ptr<void> sScriptMgrHandle
+		std::_Ptr_base<void>
+			void* _Ptr = NULL
+			std::_Ref_count_base* _Rep = 0x1C95D98F3B0
+				unsigned long _Uses = 0x1
+				unsigned long _Weaks = 0x1
+	Local std::shared_ptr<void> sScriptMgrHandle
+		std::_Ptr_base<void>
+			void* _Ptr = 0x7FF723B5C340
+			std::_Ref_count_base* _Rep = 0xC7F470FA80
+				unsigned long _Uses = 0x0
+				unsigned long _Weaks = 0x0
+	Local std::optional<unsigned int> newTimerResolution
+		std::_Optional_construct_base<unsigned int>
+			std::_Optional_destruct_base<unsigned int,1>
+				unsigned int _Value = 0x1
+				bool _Has_value = 0x1
+	Local std::shared_ptr<Acore::Asio::IoContext> ioContext
+		std::_Ptr_base<Acore::Asio::IoContext>
+			Acore::Asio::IoContext* _Ptr = 0x1C95D93C580
+				boost::asio::io_context _impl = 0x1C95D93C580
+			std::_Ref_count_base* _Rep = 0x1C95D93C570
+				unsigned long _Uses = 0x4
+				unsigned long _Weaks = 0x1
+	Local std::shared_ptr<std::thread> cliThread
+		std::_Ptr_base<std::thread>
+			std::thread* _Ptr = <Unable to read memory>
+			std::_Ref_count_base* _Rep = <Unable to read memory>
+	Local std::string configService = ""
+	Local std::shared_ptr<void> sWorldSocketMgrHandle
+		std::_Ptr_base<void>
+			void* _Ptr = NULL
+			std::_Ref_count_base* _Rep = 0x1C9240CA1E0
+				unsigned long _Uses = 0x1
+				unsigned long _Weaks = 0x1
+	Local std::shared_ptr<void> dbHandle
+		std::_Ptr_base<void>
+			void* _Ptr = NULL
+			std::_Ref_count_base* _Rep = 0x1C95FA5D840
+				unsigned long _Uses = 0x1
+				unsigned long _Weaks = 0x1
+	Local std::shared_ptr<void> mapManagementHandle
+		std::_Ptr_base<void>
+			void* _Ptr = NULL
+			std::_Ref_count_base* _Rep = 0x1C9240D9CA0
+				unsigned long _Uses = 0x1
+				unsigned long _Weaks = 0x1
+	Local std::string worldListener = "0.0.0.0"
+	Local std::shared_ptr<void> opensslHandle
+		std::_Ptr_base<void>
+			void* _Ptr = NULL
+			std::_Ref_count_base* _Rep = 0x1C95D95DC60
+				unsigned long _Uses = 0x1
+				unsigned long _Weaks = 0x1
+	Local BigNumber seed
+		bignum_st* _bn = 0x1C95D95DEA0
+	Local std::shared_ptr<std::vector<std::thread,std::allocator<std::thread> > > threadPool
+		std::_Ptr_base<std::vector<std::thread,std::allocator<std::thread> > >
+			std::vector<std::thread,std::allocator<std::thread> >* _Ptr = 0x1C95D98F790
+				_Reallocation_guard2
+					std::allocator<std::thread>& _Al = 0x1C95D9878A0
+					std::thread* _New_begin = 0x1C95D9878C0
+					unsigned int _New_capacity = 0x1C95D9878C0
+					std::thread* _Constructed_first = 0x88017000A3F7144A
+					std::thread* _Constructed_last = 0x1C95F93A5A0
+				<user defined> _Vaporization_guard = 0x5D9878A0
+				std::_Compressed_pair<std::allocator<std::thread>,std::_Vector_val<std::_Simple_types<std::thread> >,1> _Mypair = 0x1C95D98F790
+			std::_Ref_count_base* _Rep = 0x1C95D9880E0
+				unsigned long _Uses = 0x1
+				unsigned long _Weaks = 0x1
+	Local std::shared_ptr<void> sMetricHandle
+		std::_Ptr_base<void>
+			void* _Ptr = NULL
+			std::_Ref_count_base* _Rep = 0x1C95F9F8B00
+				unsigned long _Uses = 0x1
+				unsigned long _Weaks = 0x1
+	Local timecaps_tag timeResolutionLimits
+		unsigned int wPeriodMin = 0x0 <Unable to read memory>
+		unsigned int wPeriodMax = 0x4 <Unable to read memory>
+	Local std::exception& e = 0xC7F470F9D8
+		__std_exception_data _Data
+			char* _What = NULL
+			bool _DoFree = 0x40
+	Local unsigned int pid = 0x0 <Unable to read memory>
+	Local int i = 0x0 <Unable to read memory>
+	Local int coreStuckTime = 0xC7F470F844
+
+00007FF72377C13F  000000C7F470FB90  __scrt_common_main_seh+10F  D:\a\_work\1\s\src\vctools\crt\vcstartup\src\startup\exe_common.inl line 288
+	Local bool has_cctor = 0xC7F470FB80
+	Local int main_result = 0x0 <Unable to read memory>
+	Local <user defined>** tls_init_callback = <Unable to read memory>
+	Local bool is_nested = 0x0 <Unable to read memory>
+	Local <user defined>** tls_dtor_callback = <Unable to read memory>
+	Local __scrt_native_startup_state __scrt_current_native_startup_state = 0x0 <Unable to read memory>
+
+00007FFC4ED4E957  000000C7F470FBC0  BaseThreadInitThunk+17
+
+00007FFC4FD2427C  000000C7F470FC10  RtlUserThreadStart+2C
+
+
+Call stack:
+Address   Frame     Function      SourceFile
+00007FFC4FE83BF4  000000C7F470D000  NtGetContextThread+14
+
+00007FFC4D2C0B2B  000000C7F470D030  GetThreadContext+B
+
+00007FF722167AA1  000000C7F470D560  WheatyExceptionReport::printTracesForAllThreads+C1  H:\WOW MU SERVER PROJECT\SERVER\azerothcore-wotlk\src\common\Debugging\WheatyExceptionReport.cpp line 582
+	Local tagTHREADENTRY32 te32
+		unsigned long dwSize = 0x1C
+		unsigned long cntUsage = 0x0
+		unsigned long th32ThreadID = 0xEC68
+		unsigned long th32OwnerProcessID = 0xF518
+		long tpBasePri = 0xD
+		long tpDeltaPri = 0x0
+		unsigned long dwFlags = 0x0
+	Local _CONTEXT context
+		unsigned int P1Home = 0x69006C005C006F
+		unsigned int P2Home = 0x79007200630062
+		unsigned int P3Home = 0x2D006F00740070
+		unsigned int P4Home = 0x360078002D0034
+		unsigned int P5Home = 0x6C0064002E0034
+		unsigned int P6Home = 0x6C
+		unsigned long ContextFlags = 0xF010001F
+		unsigned long MxCsr = 0x1FA5
+		unsigned int SegCs = 0x33
+		unsigned int SegDs = 0x2B
+		unsigned int SegEs = 0x2B
+		unsigned int SegFs = 0x53
+		unsigned int SegGs = 0x2B
+		unsigned int SegSs = 0x2B
+		unsigned long EFlags = 0x246
+		unsigned int Dr0 = 0x0
+		unsigned int Dr1 = 0x0
+		unsigned int Dr2 = 0x0
+		unsigned int Dr3 = 0x0
+		unsigned int Dr6 = 0x0
+		unsigned int Dr7 = 0x0
+		unsigned int Rax = 0xFB
+		unsigned int Rcx = 0x380
+		unsigned int Rdx = 0xC7F470D080
+		unsigned int Rbx = 0x380
+		unsigned int Rsp = 0xC7F470D040
+		unsigned int Rbp = 0x1
+		unsigned int Rsi = 0xF518
+		unsigned int Rdi = 0x430
+		unsigned int R8 = 0xC7F470CFC8
+		unsigned int R9 = 0x0
+		unsigned int R10 = 0x380
+		unsigned int R11 = 0x380
+		unsigned int R12 = 0xC7F470DDE2
+		unsigned int R13 = 0xC7F470E070
+		unsigned int R14 = 0x0
+		unsigned int R15 = 0x1
+		unsigned int Rip = 0x7FF722167AA1
+		_XSAVE_FORMAT FltSave
+			unsigned int ControlWord = 0x27F
+			unsigned int StatusWord = 0x0
+			unsigned int TagWord = 0x0
+			unsigned int Reserved1 = 0x0
+			unsigned int ErrorOpcode = 0x0
+			unsigned long ErrorOffset = 0x0
+			unsigned int ErrorSelector = 0x0
+			unsigned int Reserved2 = 0x0
+			unsigned long DataOffset = 0x0
+			unsigned int DataSelector = 0x0
+			unsigned int Reserved3 = 0x0
+			unsigned long MxCsr = 0x1FA5
+			unsigned long MxCsr_Mask = 0x2FFFF
+			_M128A[8] FloatRegisters
+				[0] = 0xC7F470D1A0
+				[1] = 0xC7F470D1B0
+				[2] = 0xC7F470D1C0
+				[3] = 0xC7F470D1D0
+				[4] = 0xC7F470D1E0
+				[5] = 0xC7F470D1F0
+				[6] = 0xC7F470D200
+				[7] = 0xC7F470D210
+			_M128A[16] XmmRegisters
+				[0] = 0xC7F470D220
+				[1] = 0xC7F470D230
+				[2] = 0xC7F470D240
+				[3] = 0xC7F470D250
+				[4] = 0xC7F470D260
+				[5] = 0xC7F470D270
+				[6] = 0xC7F470D280
+				[7] = 0xC7F470D290
+				[8] = 0xC7F470D2A0
+				[9] = 0xC7F470D2B0
+			unsigned int[96] Reserved4
+				[0] = 0x0
+				[1] = 0x0
+				[2] = 0x0
+				[3] = 0x0
+				[4] = 0x0
+				[5] = 0x0
+				[6] = 0x0
+				[7] = 0x0
+				[8] = 0x0
+				[9] = 0x4
+		_M128A[2] Header
+			[0] = 0xC7F470D180
+			[1] = 0xC7F470D190
+		<user defined> Legacy = 0xC7F470D1A0
+		_M128A Xmm0 = 0xC7F470D220
+		_M128A Xmm1 = 0xC7F470D230
+		_M128A Xmm2 = 0xC7F470D240
+		_M128A Xmm3 = 0xC7F470D250
+		_M128A Xmm4 = 0xC7F470D260
+		_M128A Xmm5 = 0xC7F470D270
+		_M128A Xmm6 = 0xC7F470D280
+		_M128A Xmm7 = 0xC7F470D290
+		_M128A Xmm8 = 0xC7F470D2A0
+		_M128A Xmm9 = 0xC7F470D2B0
+		_M128A Xmm10
+			unsigned int Low = 0x0
+			int High = 0x0
+		_M128A Xmm11
+			unsigned int Low = 0x0
+			int High = 0x0
+		_M128A Xmm12
+			unsigned int Low = 0x0
+			int High = 0x0
+		_M128A Xmm13
+			unsigned int Low = 0x0
+			int High = 0x0
+		_M128A Xmm14
+			unsigned int Low = 0x0
+			int High = 0x0
+		_M128A Xmm15
+			unsigned int Low = 0x0
+			int High = 0x0
+		_M128A[26] VectorRegister
+			[0] = 0xC7F470D380
+			[1] = 0xC7F470D390
+			[2] = 0xC7F470D3A0
+			[3] = 0xC7F470D3B0
+			[4] = 0xC7F470D3C0
+			[5] = 0xC7F470D3D0
+			[6] = 0xC7F470D3E0
+			[7] = 0xC7F470D3F0
+			[8] = 0xC7F470D400
+			[9] = 0xC7F470D410
+		unsigned int VectorControl = 0xF989696EB5B8
+		unsigned int DebugControl = 0x7FF722165950
+		unsigned int LastBranchToRip = 0x0
+		unsigned int LastBranchFromRip = 0x0
+		unsigned int LastExceptionToRip = 0x0
+		unsigned int LastExceptionFromRip = 0x0
+
+00007FF722164FD1  000000C7F470DBF0  WheatyExceptionReport::GenerateExceptionReport+411  H:\WOW MU SERVER PROJECT\SERVER\azerothcore-wotlk\src\common\Debugging\WheatyExceptionReport.cpp line 700
+	Parameter _EXCEPTION_POINTERS* pExceptionInfo = 0x29
+		_EXCEPTION_RECORD* ExceptionRecord = <Unable to read memory>
+		_CONTEXT* ContextRecord = <Unable to read memory>
+	Local _CONTEXT* pCtx = <Unable to read memory>
+	Local _CONTEXT trashableContext
+		unsigned int P1Home = 0x3F2
+		unsigned int P2Home = 0x1C91BAE0070
+		unsigned int P3Home = 0x8
+		unsigned int P4Home = 0xC7F470E828
+		unsigned int P5Home = 0x0
+		unsigned int P6Home = 0x0
+		unsigned long ContextFlags = 0x10004F
+		unsigned long MxCsr = 0x1FA5
+		unsigned int SegCs = 0x33
+		unsigned int SegDs = 0x2B
+		unsigned int SegEs = 0x2B
+		unsigned int SegFs = 0x53
+		unsigned int SegGs = 0x2B
+		unsigned int SegSs = 0x2B
+		unsigned long EFlags = 0x202
+		unsigned int Dr0 = 0x0
+		unsigned int Dr1 = 0x0
+		unsigned int Dr2 = 0x0
+		unsigned int Dr3 = 0x0
+		unsigned int Dr6 = 0x0
+		unsigned int Dr7 = 0x0
+		unsigned int Rax = 0x0
+		unsigned int Rcx = 0x0
+		unsigned int Rdx = 0x0
+		unsigned int Rbx = 0x0
+		unsigned int Rsp = 0xC7F470FBD0
+		unsigned int Rbp = 0x0
+		unsigned int Rsi = 0x0
+		unsigned int Rdi = 0x0
+		unsigned int R8 = 0xC7F470F2F0
+		unsigned int R9 = 0xC7F470F540
+		unsigned int R10 = 0xC7F470F580
+		unsigned int R11 = 0x1C91BAE0070
+		unsigned int R12 = 0x0
+		unsigned int R13 = 0x0
+		unsigned int R14 = 0x0
+		unsigned int R15 = 0x0
+		unsigned int Rip = 0x7FFC4FD2427C
+		_XSAVE_FORMAT FltSave
+			unsigned int ControlWord = 0x27F
+			unsigned int StatusWord = 0x0
+			unsigned int TagWord = 0x0
+			unsigned int Reserved1 = 0x0
+			unsigned int ErrorOpcode = 0x0
+			unsigned long ErrorOffset = 0x4C887CF0
+			unsigned int ErrorSelector = 0x7FFC
+			unsigned int Reserved2 = 0x0
+			unsigned long DataOffset = 0x2
+			unsigned int DataSelector = 0x0
+			unsigned int Reserved3 = 0x0
+			unsigned long MxCsr = 0x1FA5
+			unsigned long MxCsr_Mask = 0x7FF7
+			_M128A[8] FloatRegisters
+				[0] = 0xC7F470D720
+				[1] = 0xC7F470D730
+				[2] = 0xC7F470D740
+				[3] = 0xC7F470D750
+				[4] = 0xC7F470D760
+				[5] = 0xC7F470D770
+				[6] = 0xC7F470D780
+				[7] = 0xC7F470D790
+			_M128A[16] XmmRegisters
+				[0] = 0xC7F470D7A0
+				[1] = 0xC7F470D7B0
+				[2] = 0xC7F470D7C0
+				[3] = 0xC7F470D7D0
+				[4] = 0xC7F470D7E0
+				[5] = 0xC7F470D7F0
+				[6] = 0xC7F470D800
+				[7] = 0xC7F470D810
+				[8] = 0xC7F470D820
+				[9] = 0xC7F470D830
+			unsigned int[96] Reserved4
+				[0] = 0x77
+				[1] = 0x0
+				[2] = 0x6F
+				[3] = 0x0
+				[4] = 0x74
+				[5] = 0x0
+				[6] = 0x6C
+				[7] = 0x0
+				[8] = 0x6B
+				[9] = 0x0
+		_M128A[2] Header
+			[0] = 0xC7F470D700
+			[1] = 0xC7F470D710
+		<user defined> Legacy = 0xC7F470D720
+		_M128A Xmm0 = 0xC7F470D7A0
+		_M128A Xmm1 = 0xC7F470D7B0
+		_M128A Xmm2 = 0xC7F470D7C0
+		_M128A Xmm3 = 0xC7F470D7D0
+		_M128A Xmm4 = 0xC7F470D7E0
+		_M128A Xmm5 = 0xC7F470D7F0
+		_M128A Xmm6 = 0xC7F470D800
+		_M128A Xmm7 = 0xC7F470D810
+		_M128A Xmm8 = 0xC7F470D820
+		_M128A Xmm9 = 0xC7F470D830
+		_M128A Xmm10
+			unsigned int Low = 0x0
+			int High = 0x0
+		_M128A Xmm11
+			unsigned int Low = 0x0
+			int High = 0x0
+		_M128A Xmm12
+			unsigned int Low = 0x0
+			int High = 0x0
+		_M128A Xmm13
+			unsigned int Low = 0x0
+			int High = 0x0
+		_M128A Xmm14
+			unsigned int Low = 0x0
+			int High = 0x0
+		_M128A Xmm15
+			unsigned int Low = 0x0
+			int High = 0x0
+		_M128A[26] VectorRegister
+			[0] = 0xC7F470D900
+			[1] = 0xC7F470D910
+			[2] = 0xC7F470D920
+			[3] = 0xC7F470D930
+			[4] = 0xC7F470D940
+			[5] = 0xC7F470D950
+			[6] = 0xC7F470D960
+			[7] = 0xC7F470D970
+			[8] = 0xC7F470D980
+			[9] = 0xC7F470D990
+		unsigned int VectorControl = 0x6400270020006E
+		unsigned int DebugControl = 0x72005F00660065
+		unsigned int LastBranchToRip = 0x27006500740061
+		unsigned int LastBranchFromRip = 0x20006E00690020
+		unsigned int LastExceptionToRip = 0x65006900660027
+		unsigned int LastExceptionFromRip = 0x6C00200064006C
+	Local _SYSTEMTIME systime
+		unsigned int wYear = 0x7EA
+		unsigned int wMonth = 0x6
+		unsigned int wDayOfWeek = 0x1
+		unsigned int wDay = 0x1
+		unsigned int wHour = 0x13
+		unsigned int wMinute = 0x36
+		unsigned int wSecond = 0x29
+		unsigned int wMilliseconds = 0x324
+	Local _EXCEPTION_RECORD* pExceptionRecord = <Unable to read memory>
+	Local unsigned int offset = 0xC7F470D5E8
+	Local char[260] szFaultingModule = "H:\WOW MU SERVER PROJECT\BUILD\bin\RelWithDe..."
+	Local unsigned long section = 0xC7F470D5E0
+
+00007FF72216625D  000000C7F470DF10  WheatyExceptionReport::WheatyUnhandledExceptionFilter+30D  H:\WOW MU SERVER PROJECT\SERVER\azerothcore-wotlk\src\common\Debugging\WheatyExceptionReport.cpp line 209
+	Local char[260] module_folder_name = "H:\WOW MU SERVER PROJECT\BUILD\bin\RelWithDe..."
+	Local _SYSTEMTIME systime
+		unsigned int wYear = 0x7EA
+		unsigned int wMonth = 0x6
+		unsigned int wDayOfWeek = 0x1
+		unsigned int wDay = 0x1
+		unsigned int wHour = 0x13
+		unsigned int wMinute = 0x36
+		unsigned int wSecond = 0x29
+		unsigned int wMilliseconds = 0x248
+	Local char[260] crash_folder_path = "H:\WOW MU SERVER PROJECT\BUILD\bin\RelWithDe..."
+	Local std::unique_lock<std::mutex> guard
+		std::mutex* _Pmtx = 0x7FF723FE0380
+			std::_Mutex_base
+				_Mtx_internal_imp_t _Mtx_storage = 0x7FF723FE0380
+		bool _Owns = 0x1
+	Local _MINIDUMP_USER_STREAM additionalStream
+		unsigned int Type = 0xA
+		unsigned long BufferSize = 0x1FA
+		void* Buffer = 0x1C90BD0B360
+	Local _MINIDUMP_USER_STREAM_INFORMATION additionalStreamInfo
+		unsigned long UserStreamCount = 0x1
+		_MINIDUMP_USER_STREAM* UserStreamArray = 0xC7F470DC60
+			unsigned int Type = 0xA
+			unsigned long BufferSize = 0x1FA
+			void* Buffer = 0x1C90BD0B360
+	Local _MINIDUMP_EXCEPTION_INFORMATION info
+		unsigned long ThreadId = 0xEC68
+		_EXCEPTION_POINTERS* ExceptionPointers = 0xC7F470E070
+			_EXCEPTION_RECORD* ExceptionRecord = 0xC7F470F030
+				unsigned long ExceptionCode = 0xC0000420
+				unsigned long ExceptionFlags = 0x80
+				_EXCEPTION_RECORD* ExceptionRecord = NULL
+				void* ExceptionAddress = 0x7FF72359AC34
+				unsigned long NumberParameters = 0x2
+				unsigned int[15] ExceptionInformation
+					[0] = 0x1C90BD0B360
+					[1] = 0x7FF72359AC34
+					[2] = 0x0
+					[3] = 0x0
+					[4] = 0x0
+					[5] = 0x0
+					[6] = 0x0
+					[7] = 0x0
+					[8] = 0x0
+					[9] = 0x0
+			_CONTEXT* ContextRecord = 0xC7F470E870
+				unsigned int P1Home = 0x3F2
+				unsigned int P2Home = 0x1C91BAE0070
+				unsigned int P3Home = 0x8
+				unsigned int P4Home = 0xC7F470E828
+				unsigned int P5Home = 0x0
+				unsigned int P6Home = 0x0
+				unsigned long ContextFlags = 0x10004F
+				unsigned long MxCsr = 0x1FA5
+				unsigned int SegCs = 0x33
+				unsigned int SegDs = 0x2B
+				unsigned int SegEs = 0x2B
+				unsigned int SegFs = 0x53
+				unsigned int SegGs = 0x2B
+				unsigned int SegSs = 0x2B
+				unsigned long EFlags = 0x202
+				unsigned int Dr0 = 0x0
+				unsigned int Dr1 = 0x0
+				unsigned int Dr2 = 0x0
+				unsigned int Dr3 = 0x0
+				unsigned int Dr6 = 0x0
+				unsigned int Dr7 = 0x0
+				unsigned int Rax = 0x0
+				unsigned int Rcx = 0x0
+				unsigned int Rdx = 0x0
+				unsigned int Rbx = 0xC7F470F160
+				unsigned int Rsp = 0xC7F470F010
+				unsigned int Rbp = 0x2
+				unsigned int Rsi = 0x0
+				unsigned int Rdi = 0xC0000420
+				unsigned int R8 = 0xC7F470F2F0
+				unsigned int R9 = 0xC7F470F540
+				unsigned int R10 = 0xC7F470F580
+				unsigned int R11 = 0x1C91BAE0070
+				unsigned int R12 = 0xC7F470F580
+				unsigned int R13 = 0xC7F470F540
+				unsigned int R14 = 0xC7F470F2F0
+				unsigned int R15 = 0x27A
+				unsigned int Rip = 0x7FFC4D28FE0A
+				_XSAVE_FORMAT FltSave = 0xC7F470E970
+				_M128A[2] Header
+					[0] = 0xC7F470E970
+					[1] = 0xC7F470E980
+				_M128A[8] Legacy
+					[0] = 0xC7F470E990
+					[1] = 0xC7F470E9A0
+					[2] = 0xC7F470E9B0
+					[3] = 0xC7F470E9C0
+					[4] = 0xC7F470E9D0
+					[5] = 0xC7F470E9E0
+					[6] = 0xC7F470E9F0
+					[7] = 0xC7F470EA00
+				_M128A Xmm0 = 0xC7F470EA10
+				_M128A Xmm1 = 0xC7F470EA20
+				_M128A Xmm2 = 0xC7F470EA30
+				_M128A Xmm3 = 0xC7F470EA40
+				_M128A Xmm4 = 0xC7F470EA50
+				_M128A Xmm5 = 0xC7F470EA60
+				_M128A Xmm6 = 0xC7F470EA70
+				_M128A Xmm7 = 0xC7F470EA80
+				_M128A Xmm8 = 0xC7F470EA90
+				_M128A Xmm9 = 0xC7F470EAA0
+				_M128A Xmm10 = 0xC7F470EAB0
+				_M128A Xmm11 = 0xC7F470EAC0
+				_M128A Xmm12 = 0xC7F470EAD0
+				_M128A Xmm13 = 0xC7F470EAE0
+				_M128A Xmm14 = 0xC7F470EAF0
+				_M128A Xmm15 = 0xC7F470EB00
+				_M128A[26] VectorRegister
+					[0] = 0xC7F470EB70
+					[1] = 0xC7F470EB80
+					[2] = 0xC7F470EB90
+					[3] = 0xC7F470EBA0
+					[4] = 0xC7F470EBB0
+					[5] = 0xC7F470EBC0
+					[6] = 0xC7F470EBD0
+					[7] = 0xC7F470EBE0
+					[8] = 0xC7F470EBF0
+					[9] = 0xC7F470EC00
+				unsigned int VectorControl = 0x6400270020006E
+				unsigned int DebugControl = 0x72005F00660065
+				unsigned int LastBranchToRip = 0x27006500740061
+				unsigned int LastBranchFromRip = 0x20006E00690020
+				unsigned int LastExceptionToRip = 0x65006900660027
+				unsigned int LastExceptionFromRip = 0x6C00200064006C
+		int ClientPointers = 0x0
+	Local <user defined>* WheatyExceptionReport::m_previousFilter = <Unable to read memory>
+	Local void* WheatyExceptionReport::m_hReportFile = <Unable to read memory>
+
+00007FFC4D2E16D3  000000C7F470E000  UnhandledExceptionFilter+1F3
+
+00007FFC4FE88C11  000000C7F470E030  strncpy+BC1
+
+00007FFC4FE41733  000000C7F470E0A0  __C_specific_handler+93
+
+00007FFC4FE863DF  000000C7F470E0D0  __chkstk+9F
+
+00007FFC4FD39497  000000C7F470E820  RtlLocateExtendedFeature+597
+
+00007FFC4FD90731  000000C7F470F000  RtlRaiseException+221
+
+00007FFC4D28FE0A  000000C7F470F100  RaiseException+8A
+
+00007FF7235FB385  000000C7F470F1B0  Acore::Abort+105  H:\WOW MU SERVER PROJECT\SERVER\azerothcore-wotlk\src\common\Debugging\Errors.cpp line 145
+	Parameter std::basic_string_view<char,std::char_traits<char> > file
+		char* _Mydata = <Unable to read memory>
+		unsigned int _Mysize = 0x8 <Unable to read memory>
+	Parameter unsigned int line = 0x0 <Unable to read memory>
+	Parameter std::basic_string_view<char,std::char_traits<char> > function
+		char* _Mydata = <Unable to read memory>
+		unsigned int _Mysize = 0x8 <Unable to read memory>
+	Parameter std::basic_string_view<char,std::char_traits<char> > fmtMessage
+		char* _Mydata = <Unable to read memory>
+		unsigned int _Mysize = 0x8 <Unable to read memory>
+	Local unsigned int[2] execeptionArgs
+		[0] = 0x1C90BD0B360
+		[1] = 0x7FF72359AC34
+	Local std::string formattedMessage = "
+#------------------------------------------..."
+
+00007FF72359AC34  000000C7F470F2A0  Acore::Abort<std::basic_string<char,std::char_traits<char>,std::allocator<char> > &,unsigned int &,char const * &>+B4  H:\WOW MU SERVER PROJECT\SERVER\azerothcore-wotlk\src\common\Debugging\Errors.h line 46
+	Parameter std::basic_string_view<char,std::char_traits<char> > fmt
+		char* _Mydata = <Unable to read memory>
+		unsigned int _Mysize = 0x8 <Unable to read memory>
+	Parameter std::string& <args_0> = "Your database structure is not up to date. P..."
+	Parameter unsigned int& <args_1> = 0x41E
+	Parameter char&* <args_2> = "Unknown column 'def_rate' in 'field list'"
+
+00007FF7235A0077  000000C7F470F3E0  MySQLConnection::_HandleMySQLErrno+BB7  H:\WOW MU SERVER PROJECT\SERVER\azerothcore-wotlk\src\server\database\Database\MySQLConnection.cpp line 634
+	Parameter unsigned int errNo = 0xC7F470F300
+	Parameter unsigned int errNo = 0x0
+	Parameter char* err = "Unknown column 'def_rate' in 'field list'"
+	Parameter char* err = "J;"
+	Local std::string str = "Your database structure is not up to date. P..."
+	Local unsigned int lErrno = 0x0 <Unable to read memory>
+
+00007FF7235A103E  000000C7F470F500  MySQLConnection::_Query+47E  H:\WOW MU SERVER PROJECT\SERVER\azerothcore-wotlk\src\server\database\Database\MySQLConnection.cpp line 340
+	Parameter MySQLField** pFields = NULL
+	Parameter unsigned int* pRowCount = 0x0
+	Parameter unsigned int* pFieldCount = 0x0
+	Parameter unsigned int* pFieldCount = 0x0
+	Local unsigned int lErrno = 0xC7F470F420
+
+00007FF72359F3EA  000000C7F470F560  MySQLConnection::Query+4A  H:\WOW MU SERVER PROJECT\SERVER\azerothcore-wotlk\src\server\database\Database\MySQLConnection.cpp line 320
+	Local MySQLConnection* this = <Unable to read memory>
+	Parameter std::basic_string_view<char,std::char_traits<char> > sql
+		char* _Mydata = <Unable to read memory>
+		unsigned int _Mysize = 0x8 <Unable to read memory>
+	Local MySQLField* fields = NULL
+	Local unsigned int rowCount = 0xC7F470F580
+	Local MySQLResult* result = NULL
+	Local unsigned int fieldCount = 0xC7F470F578
+
+00007FF72358A042  000000C7F470F5B0  DatabaseWorkerPool<WorldDatabaseConnection>::Query+32  H:\WOW MU SERVER PROJECT\SERVER\azerothcore-wotlk\src\server\database\Database\DatabaseWorkerPool.cpp line 186
+	Local DatabaseWorkerPool<WorldDatabaseConnection>* this = <Unable to read memory>
+	Local ResultSet* result = <Unable to read memory>
+
+00007FF722187809  000000C7F470F780  LoadMUItems+79  H:\WOW MU SERVER PROJECT\SERVER\azerothcore-wotlk\modules\mod-mucore\src\mod_mucore.cpp line 986
+	Local unsigned int count = 0xC7F470F650
+	Local std::shared_ptr<ResultSet> result
+		std::_Ptr_base<ResultSet>
+			ResultSet* _Ptr = 0x4
+				std::vector<QueryResultFieldMetadata,std::allocator<QueryResultFieldMetadata> > _fieldMetadata = 0x4
+				unsigned int _rowCount = 0x1C <Unable to read memory>
+				Field* _currentRow = <Unable to read memory>
+				unsigned int _fieldCount = 0x2C <Unable to read memory>
+				MySQLResult* _result = <Unable to read memory>
+				MySQLField* _fields = <Unable to read memory>
+			std::_Ref_count_base* _Rep = 0x7FF7238FD760
+				unsigned long _Uses = 0x72657364
+				unsigned long _Weaks = 0x2D726576
+	Local MUItemStats s
+		unsigned int entry = 0xF
+		unsigned int excEntry = 0x0
+		unsigned int muLevel = 0xE47C
+		unsigned int itemGroup = 0x0
+		unsigned int kindA = 0x0
+		unsigned int dmgMin = 0x0
+		unsigned int dmgMax = 0x0
+		unsigned int wizardry = 0x88B0
+		unsigned int atkSpeed = 0x4C88
+		unsigned int defense = 0x7FFC
+		unsigned int defRate = 0x0
+		unsigned int reqLevel = 0x12
+		unsigned int reqStr = 0x0
+		unsigned int reqAgi = 0x0
+		unsigned int reqInt = 0x0
+		unsigned int reqSta = 0x8F
+		unsigned int reqCmd = 0x0
+		unsigned int canExcellent = 0x0
+		unsigned int classMask = 0x2377B06E
+		unsigned int excDmgMin = 0x7FF7
+		unsigned int excDmgMax = 0x0
+		unsigned int excDefense = 0x90
+		unsigned int excWizardry = 0x0
+		unsigned int excDefRate = 0x0
+		unsigned int excReqStr = 0x0
+		unsigned int excReqAgi = 0xABCE
+		unsigned int excReqSta = 0x2211
+		unsigned int excReqInt = 0x7FF7
+		unsigned int excReqCmd = 0x0
+		bool isExcellent = 0x60
+		unsigned int setId = 0x7FF7
+	Local Field* f = <Unable to read memory>
+	Local MUItemStats exc
+		unsigned int entry = 0xF
+		unsigned int excEntry = 0x0
+		unsigned int muLevel = 0xE47C
+		unsigned int itemGroup = 0x0
+		unsigned int kindA = 0x0
+		unsigned int dmgMin = 0x0
+		unsigned int dmgMax = 0x0
+		unsigned int wizardry = 0xF790
+		unsigned int atkSpeed = 0xF470
+		unsigned int defense = 0xC7
+		unsigned int defRate = 0x0
+		unsigned int reqLevel = 0x4
+		unsigned int reqStr = 0x0
+		unsigned int reqAgi = 0x0
+		unsigned int reqInt = 0x0
+		unsigned int reqSta = 0xD760
+		unsigned int reqCmd = 0x238F
+		unsigned int canExcellent = 0xF7
+		unsigned int classMask = 0x100
+		unsigned int excDmgMin = 0x0
+		unsigned int excDmgMax = 0x0
+		unsigned int excDefense = 0xF
+		unsigned int excWizardry = 0x0
+		unsigned int excDefRate = 0x0
+		unsigned int excReqStr = 0x0
+		unsigned int excReqAgi = 0xE47C
+		unsigned int excReqSta = 0x0
+		unsigned int excReqInt = 0x0
+		unsigned int excReqCmd = 0x0
+		bool isExcellent = 0x90
+		unsigned int setId = 0xC7
+
+00007FF72218E0C9  000000C7F470F7B0  MUCoreWorldScript::OnStartup+9  H:\WOW MU SERVER PROJECT\SERVER\azerothcore-wotlk\modules\mod-mucore\src\mod_mucore.cpp line 3585
+	Local MUCoreWorldScript* this = 0xF989696ED628
+		WorldScript
+			ScriptObject
+				std::string _name = 0xF989696ED630 <Unable to read memory>
+				unsigned int _totalAvailableHooks = 0xF989696ED650 <Unable to read memory>
+
+00007FF722B1D41D  000000C7F470F7E0  ScriptMgr::OnStartup+2D  H:\WOW MU SERVER PROJECT\SERVER\azerothcore-wotlk\src\server\game\Scripting\ScriptDefines\WorldScript.cpp line 64
+	Local ScriptMgr* this = 0x20
+		unsigned int _scriptCount = 0x28 <Unable to read memory>
+		std::atomic<long> _scheduledScripts
+			std::_Atomic_integral_facade<long>
+				std::_Atomic_integral<long,4>
+					std::_Atomic_storage<long,4>
+						std::_Atomic_padded<long> _Storage = 0x2C <Unable to read memory>
+		<user defined>* _script_loader_callback = <Unable to read memory>
+		<user defined>* _modules_loader_callback = <Unable to read memory>
+
+00007FF7221574B5  000000C7F470FB50  main+21C5  H:\WOW MU SERVER PROJECT\SERVER\azerothcore-wotlk\src\server\apps\worldserver\Main.cpp line 387
+	Parameter int argc = 0xC7F470FB60
+	Parameter char** argv = NULL
+	Local std::shared_ptr<boost::dll::shared_library> winmm
+		std::_Ptr_base<boost::dll::shared_library>
+			boost::dll::shared_library* _Ptr = 0x1C95D8D3ED0
+				boost::dll::detail::shared_library_impl
+					HINSTANCE__* handle_ = 0x905A4D
+			std::_Ref_count_base* _Rep = 0x1C95D902910
+				unsigned long _Uses = 0x1
+				unsigned long _Weaks = 0x1
+	Local std::string pidFile = ""
+	Local int numThreads = 0x0 <Unable to read memory>
+	Local std::unique_ptr<AsyncAcceptor,std::default_delete<AsyncAcceptor> > raAcceptor
+		std::_Compressed_pair<std::default_delete<AsyncAcceptor>,AsyncAcceptor *,1> _Mypair
+			AsyncAcceptor* _Myval2 = NULL
+	Local boost::asio::basic_signal_set<boost::asio::any_io_executor> signals
+		initiate_async_wait
+			boost::asio::basic_signal_set<boost::asio::any_io_executor>* self_ = 0x1C95D8D94A0
+				initiate_async_wait
+					boost::asio::basic_signal_set<boost::asio::any_io_executor>* self_ = 0x7FF7238FCF68
+				boost::asio::detail::io_object_impl<boost::asio::detail::signal_set_service,boost::asio::any_io_executor> impl_ = 0x1C95D8D94A0
+		boost::asio::detail::io_object_impl<boost::asio::detail::signal_set_service,boost::asio::any_io_executor> impl_
+			implementation_type
+				boost::asio::detail::op_queue<boost::asio::detail::signal_op> queue_ = 0xC7F470FAC0
+				boost::asio::detail::signal_set_service::registration* signals_ = 0x1C95D90F0E0
+			boost::asio::detail::signal_set_service* service_ = 0x1C95D8D94A0
+				boost::asio::detail::execution_context_service_base<boost::asio::detail::signal_set_service>
+					boost::asio::execution_context::service
+						key
+							type_info* type_info_ = 0x7FF7238FCF68
+							boost::asio::execution_context::id* id_ = 0x48
+						boost::asio::execution_context::service::key key_ = 0x1C95D8D94A8
+						boost::asio::execution_context& owner_ = 0x1C95D933820
+						boost::asio::execution_context::service* next_ = 0x1C95D8BF510
+				registration
+					int signal_number_ = 0x238FCF68
+					boost::asio::detail::op_queue<boost::asio::detail::signal_op>* queue_ = 0x7FF724007BD0
+					unsigned int undelivered_ = 0x0
+					boost::asio::detail::signal_set_service::registration* next_in_table_ = 0x1C95D93C580
+					boost::asio::detail::signal_set_service::registration* prev_in_table_ = 0x1C95D8BF510
+					boost::asio::detail::signal_set_service::registration* next_in_set_ = 0x1C95D8BF510
+				implementation_type
+					boost::asio::detail::op_queue<boost::asio::detail::signal_op> queue_ = 0x1C95D8D94A0
+					boost::asio::detail::signal_set_service::registration* signals_ = NULL
+				signal_op_cancellation
+					boost::asio::detail::signal_set_service* service_ = 0x7FF7238FCF68
+					boost::asio::detail::signal_set_service::implementation_type* implementation_ = 0x7FF724007BD0
+				boost::asio::detail::win_iocp_io_context& scheduler_ = 0x1C95D8BF510
+				boost::asio::detail::signal_set_service::registration*[23] registrations_
+					[0] = NULL
+					[1] = NULL
+					[2] = 0x1C95D934120
+					[3] = NULL
+					[4] = NULL
+					[5] = NULL
+					[6] = NULL
+					[7] = NULL
+					[8] = NULL
+					[9] = NULL
+				boost::asio::detail::signal_set_service* next_ = NULL
+				boost::asio::detail::signal_set_service* prev_ = NULL
+			boost::asio::detail::signal_set_service::implementation_type implementation_
+				boost::asio::detail::op_queue<boost::asio::detail::signal_op> queue_ = 0xC7F470FAC8
+				boost::asio::detail::signal_set_service::registration* signals_ = 0x1C95D934120
+			boost::asio::any_io_executor executor_
+				boost::asio::execution::any_executor<boost::asio::execution::context_as_t<boost::asio::execution_context &>,boost::asio::execution::detail::blocking::never_t<0>,boost::asio::execution::prefer_only<boost::asio::execution::detail::blocking::possibly_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::outstanding_work::tracked_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::outstanding_work::untracked_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::relationship::fork_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::relationship::continuation_t<0> > >
+					boost::asio::execution::detail::any_executor_base
+						<user defined> unspecified_bool_type_t = 0xC7F470FAE0
+						object_fns
+							<user defined>* destroy = 0xC7F470FB10
+							<user defined>* copy = 0x1C95D93C580
+							<user defined>* move = 0xC7F470FB10
+							<user defined>* target = 0x7FF7238FE688
+						target_fns
+							<user defined>* target_type = 0xC7F470FB10
+							<user defined>* equal = 0x1C95D93C580
+							<user defined>* execute = 0xC7F470FB10
+							<user defined>* blocking_execute = 0x7FF7238FE688
+						object_type
+							unsigned int[24] data
+								[0] = 0x10
+								[1] = 0xFB
+								[2] = 0x70
+								[3] = 0xF4
+								[4] = 0xC7
+								[5] = 0x0
+								[6] = 0x0
+								[7] = 0x0
+								[8] = 0x80
+								[9] = 0xC5
+						boost::asio::aligned_storage<24,8>::type object_ = 0xC7F470FAE0
+						boost::asio::execution::detail::any_executor_base::object_fns* object_fns_ = 0x7FF7238FE688
+						void* target_ = 0xC7F470FAE0
+						boost::asio::execution::detail::any_executor_base::target_fns* target_fns_ = 0x7FF7238FE648
+					boost::asio::execution::detail::any_executor_base::prop_fns<boost::asio::execution::any_executor<boost::asio::execution::context_as_t<boost::asio::execution_context &>,boost::asio::execution::detail::blocking::never_t<0>,boost::asio::execution::prefer_only<boost::asio::execution::detail::blocking::possibly_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::outstanding_work::tracked_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::outstanding_work::untracked_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::relationship::fork_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::relationship::continuation_t<0> > > >* prop_fns_ = 0x7FF7238FE560
+					?$find_convertible_requirable_property@U?$never_t@$0A@@blocking@detail@execution@asio@boost@@
+						boost::asio::execution::detail::supportable_properties<0,void __cdecl(boost::asio::execution::context_as_t<boost::asio::execution_context &>,boost::asio::execution::detail::blocking::never_t<0>,boost::asio::execution::prefer_only<boost::asio::execution::detail::blocking::possibly_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::outstanding_work::tracked_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::outstanding_work::untracked_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::relationship::fork_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::relationship::continuation_t<0> >)>::find_convertible_requirable_property<boost::asio::execution::detail::blocking::never_t<0> >
+							boost::asio::execution::detail::supportable_properties<1,void __cdecl(boost::asio::execution::detail::blocking::never_t<0>,boost::asio::execution::prefer_only<boost::asio::execution::detail::blocking::possibly_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::outstanding_work::tracked_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::outstanding_work::untracked_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::relationship::fork_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::relationship::continuation_t<0> >)>::find_convertible_requirable_property<boost::asio::execution::detail::blocking::never_t<0> >
+					?$find_convertible_preferable_property@U?$possibly_t@$0A@@blocking@detail@execution@asio@boost@@
+						boost::asio::execution::detail::supportable_properties<0,void __cdecl(boost::asio::execution::context_as_t<boost::asio::execution_context &>,boost::asio::execution::detail::blocking::never_t<0>,boost::asio::execution::prefer_only<boost::asio::execution::detail::blocking::possibly_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::outstanding_work::tracked_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::outstanding_work::untracked_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::relationship::fork_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::relationship::continuation_t<0> >)>::find_convertible_preferable_property<boost::asio::execution::detail::blocking::possibly_t<0> >
+							boost::asio::execution::detail::supportable_properties<1,void __cdecl(boost::asio::execution::detail::blocking::never_t<0>,boost::asio::execution::prefer_only<boost::asio::execution::detail::blocking::possibly_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::outstanding_work::tracked_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::outstanding_work::untracked_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::relationship::fork_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::relationship::continuation_t<0> >)>::find_convertible_preferable_property<boost::asio::execution::detail::blocking::possibly_t<0> >
+								boost::asio::execution::detail::supportable_properties<2,void __cdecl(boost::asio::execution::prefer_only<boost::asio::execution::detail::blocking::possibly_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::outstanding_work::tracked_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::outstanding_work::untracked_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::relationship::fork_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::relationship::continuation_t<0> >)>::find_convertible_preferable_property<boost::asio::execution::detail::blocking::possibly_t<0> >
+					?$find_convertible_preferable_property@U?$tracked_t@$0A@@outstanding_work@detail@execution@asio@boost@@
+						boost::asio::execution::detail::supportable_properties<0,void __cdecl(boost::asio::execution::context_as_t<boost::asio::execution_context &>,boost::asio::execution::detail::blocking::never_t<0>,boost::asio::execution::prefer_only<boost::asio::execution::detail::blocking::possibly_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::outstanding_work::tracked_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::outstanding_work::untracked_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::relationship::fork_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::relationship::continuation_t<0> >)>::find_convertible_preferable_property<boost::asio::execution::detail::outstanding_work::tracked_t<0> >
+							boost::asio::execution::detail::supportable_properties<1,void __cdecl(boost::asio::execution::detail::blocking::never_t<0>,boost::asio::execution::prefer_only<boost::asio::execution::detail::blocking::possibly_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::outstanding_work::tracked_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::outstanding_work::untracked_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::relationship::fork_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::relationship::continuation_t<0> >)>::find_convertible_preferable_property<boost::asio::execution::detail::outstanding_work::tracked_t<0> >
+								boost::asio::execution::detail::supportable_properties<2,void __cdecl(boost::asio::execution::prefer_only<boost::asio::execution::detail::blocking::possibly_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::outstanding_work::tracked_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::outstanding_work::untracked_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::relationship::fork_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::relationship::continuation_t<0> >)>::find_convertible_preferable_property<boost::asio::execution::detail::outstanding_work::tracked_t<0> >
+									boost::asio::execution::detail::supportable_properties<3,void __cdecl(boost::asio::execution::prefer_only<boost::asio::execution::detail::outstanding_work::tracked_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::outstanding_work::untracked_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::relationship::fork_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::relationship::continuation_t<0> >)>::find_convertible_preferable_property<boost::asio::execution::detail::outstanding_work::tracked_t<0> >
+					?$find_convertible_preferable_property@U?$untracked_t@$0A@@outstanding_work@detail@execution@asio@boost@@
+						boost::asio::execution::detail::supportable_properties<0,void __cdecl(boost::asio::execution::context_as_t<boost::asio::execution_context &>,boost::asio::execution::detail::blocking::never_t<0>,boost::asio::execution::prefer_only<boost::asio::execution::detail::blocking::possibly_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::outstanding_work::tracked_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::outstanding_work::untracked_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::relationship::fork_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::relationship::continuation_t<0> >)>::find_convertible_preferable_property<boost::asio::execution::detail::outstanding_work::untracked_t<0> >
+							boost::asio::execution::detail::supportable_properties<1,void __cdecl(boost::asio::execution::detail::blocking::never_t<0>,boost::asio::execution::prefer_only<boost::asio::execution::detail::blocking::possibly_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::outstanding_work::tracked_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::outstanding_work::untracked_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::relationship::fork_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::relationship::continuation_t<0> >)>::find_convertible_preferable_property<boost::asio::execution::detail::outstanding_work::untracked_t<0> >
+								boost::asio::execution::detail::supportable_properties<2,void __cdecl(boost::asio::execution::prefer_only<boost::asio::execution::detail::blocking::possibly_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::outstanding_work::tracked_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::outstanding_work::untracked_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::relationship::fork_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::relationship::continuation_t<0> >)>::find_convertible_preferable_property<boost::asio::execution::detail::outstanding_work::untracked_t<0> >
+									boost::asio::execution::detail::supportable_properties<3,void __cdecl(boost::asio::execution::prefer_only<boost::asio::execution::detail::outstanding_work::tracked_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::outstanding_work::untracked_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::relationship::fork_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::relationship::continuation_t<0> >)>::find_convertible_preferable_property<boost::asio::execution::detail::outstanding_work::untracked_t<0> >
+										boost::asio::execution::detail::supportable_properties<4,void __cdecl(boost::asio::execution::prefer_only<boost::asio::execution::detail::outstanding_work::untracked_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::relationship::fork_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::relationship::continuation_t<0> >)>::find_convertible_preferable_property<boost::asio::execution::detail::outstanding_work::untracked_t<0> >
+					?$find_convertible_preferable_property@U?$fork_t@$0A@@relationship@detail@execution@asio@boost@@
+						boost::asio::execution::detail::supportable_properties<0,void __cdecl(boost::asio::execution::context_as_t<boost::asio::execution_context &>,boost::asio::execution::detail::blocking::never_t<0>,boost::asio::execution::prefer_only<boost::asio::execution::detail::blocking::possibly_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::outstanding_work::tracked_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::outstanding_work::untracked_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::relationship::fork_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::relationship::continuation_t<0> >)>::find_convertible_preferable_property<boost::asio::execution::detail::relationship::fork_t<0> >
+							boost::asio::execution::detail::supportable_properties<1,void __cdecl(boost::asio::execution::detail::blocking::never_t<0>,boost::asio::execution::prefer_only<boost::asio::execution::detail::blocking::possibly_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::outstanding_work::tracked_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::outstanding_work::untracked_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::relationship::fork_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::relationship::continuation_t<0> >)>::find_convertible_preferable_property<boost::asio::execution::detail::relationship::fork_t<0> >
+								boost::asio::execution::detail::supportable_properties<2,void __cdecl(boost::asio::execution::prefer_only<boost::asio::execution::detail::blocking::possibly_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::outstanding_work::tracked_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::outstanding_work::untracked_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::relationship::fork_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::relationship::continuation_t<0> >)>::find_convertible_preferable_property<boost::asio::execution::detail::relationship::fork_t<0> >
+									boost::asio::execution::detail::supportable_properties<3,void __cdecl(boost::asio::execution::prefer_only<boost::asio::execution::detail::outstanding_work::tracked_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::outstanding_work::untracked_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::relationship::fork_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::relationship::continuation_t<0> >)>::find_convertible_preferable_property<boost::asio::execution::detail::relationship::fork_t<0> >
+										boost::asio::execution::detail::supportable_properties<4,void __cdecl(boost::asio::execution::prefer_only<boost::asio::execution::detail::outstanding_work::untracked_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::relationship::fork_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::relationship::continuation_t<0> >)>::find_convertible_preferable_property<boost::asio::execution::detail::relationship::fork_t<0> >
+											boost::asio::execution::detail::supportable_properties<5,void __cdecl(boost::asio::execution::prefer_only<boost::asio::execution::detail::relationship::fork_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::relationship::continuation_t<0> >)>::find_convertible_preferable_property<boost::asio::execution::detail::relationship::fork_t<0> >
+					?$find_convertible_preferable_property@U?$continuation_t@$0A@@relationship@detail@execution@asio@boost@@
+						boost::asio::execution::detail::supportable_properties<0,void __cdecl(boost::asio::execution::context_as_t<boost::asio::execution_context &>,boost::asio::execution::detail::blocking::never_t<0>,boost::asio::execution::prefer_only<boost::asio::execution::detail::blocking::possibly_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::outstanding_work::tracked_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::outstanding_work::untracked_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::relationship::fork_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::relationship::continuation_t<0> >)>::find_convertible_preferable_property<boost::asio::execution::detail::relationship::continuation_t<0> >
+							boost::asio::execution::detail::supportable_properties<1,void __cdecl(boost::asio::execution::detail::blocking::never_t<0>,boost::asio::execution::prefer_only<boost::asio::execution::detail::blocking::possibly_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::outstanding_work::tracked_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::outstanding_work::untracked_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::relationship::fork_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::relationship::continuation_t<0> >)>::find_convertible_preferable_property<boost::asio::execution::detail::relationship::continuation_t<0> >
+								boost::asio::execution::detail::supportable_properties<2,void __cdecl(boost::asio::execution::prefer_only<boost::asio::execution::detail::blocking::possibly_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::outstanding_work::tracked_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::outstanding_work::untracked_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::relationship::fork_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::relationship::continuation_t<0> >)>::find_convertible_preferable_property<boost::asio::execution::detail::relationship::continuation_t<0> >
+									boost::asio::execution::detail::supportable_properties<3,void __cdecl(boost::asio::execution::prefer_only<boost::asio::execution::detail::outstanding_work::tracked_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::outstanding_work::untracked_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::relationship::fork_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::relationship::continuation_t<0> >)>::find_convertible_preferable_property<boost::asio::execution::detail::relationship::continuation_t<0> >
+										boost::asio::execution::detail::supportable_properties<4,void __cdecl(boost::asio::execution::prefer_only<boost::asio::execution::detail::outstanding_work::untracked_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::relationship::fork_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::relationship::continuation_t<0> >)>::find_convertible_preferable_property<boost::asio::execution::detail::relationship::continuation_t<0> >
+											boost::asio::execution::detail::supportable_properties<5,void __cdecl(boost::asio::execution::prefer_only<boost::asio::execution::detail::relationship::fork_t<0> >,boost::asio::execution::prefer_only<boost::asio::execution::detail::relationship::continuation_t<0> >)>::find_convertible_preferable_property<boost::asio::execution::detail::relationship::continuation_t<0> >
+												boost::asio::execution::detail::supportable_properties<6,void __cdecl(boost::asio::execution::prefer_only<boost::asio::execution::detail::relationship::continuation_t<0> >)>::find_convertible_preferable_property<boost::asio::execution::detail::relationship::continuation_t<0> >
+	Local std::shared_ptr<std::thread> soapThread
+		std::_Ptr_base<std::thread>
+			std::thread* _Ptr = NULL
+			std::_Ref_count_base* _Rep = NULL
+	Local boost::system::error_code dllError
+		data
+			int val_ = 0x0 <Unable to read memory>
+			boost::system::error_category* cat_ = <Unable to read memory>
+		boost::system::error_code::data d1_
+			int val_ = 0x0 <Unable to read memory>
+			<user defined> cat_ = 0x8 <Unable to read memory>
+		unsigned int[16] d2_
+			[0] = 0x0 <Unable to read memory>
+			[1] = 0x1 <Unable to read memory>
+			[2] = 0x2 <Unable to read memory>
+			[3] = 0x3 <Unable to read memory>
+			[4] = 0x4 <Unable to read memory>
+			[5] = 0x5 <Unable to read memory>
+			[6] = 0x6 <Unable to read memory>
+			[7] = 0x7 <Unable to read memory>
+			[8] = 0x8 <Unable to read memory>
+			[9] = 0x9 <Unable to read memory>
+		unsigned int lc_flags_ = 0x10 <Unable to read memory>
+	Local int networkThreads = 0x0 <Unable to read memory>
+	Local std::filesystem::path configFile
+		std::basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t> > _Text
+			<user defined> _Released_buffer = 0xC7F470FA60
+			std::_Compressed_pair<std::allocator<wchar_t>,std::_String_val<std::_Simple_types<wchar_t> >,1> _Mypair
+				std::_String_val<std::_Simple_types<wchar_t> > _Myval2 = 0xC7F470FA60
+	Local boost::program_options::variables_map vm
+		boost::program_options::abstract_variables_map
+			boost::program_options::abstract_variables_map* m_next = NULL
+		std::map<std::basic_string<char,std::char_traits<char>,std::allocator<char> >,boost::program_options::variable_value,std::less<std::basic_string<char,std::char_traits<char>,std::allocator<char> > >,std::allocator<std::pair<std::basic_string<char,std::char_traits<char>,std::allocator<char> > const ,boost::program_options::variable_value> > >
+			std::_Tree<std::_Tmap_traits<std::basic_string<char,std::char_traits<char>,std::allocator<char> >,boost::program_options::variable_value,std::less<std::basic_string<char,std::char_traits<char>,std::allocator<char> > >,std::allocator<std::pair<std::basic_string<char,std::char_traits<char>,std::allocator<char> > const ,boost::program_options::variable_value> >,0> >
+				<user defined> value_compare = 0xC7F470F8E0
+				std::_Compressed_pair<std::less<std::basic_string<char,std::char_traits<char>,std::allocator<char> > >,std::_Compressed_pair<std::allocator<std::_Tree_node<std::pair<std::basic_string<char,std::char_traits<char>,std::allocator<char> > const ,boost::program_options::variable_value>,void *> >,std::_Tree_val<std::_Tree_simple_types<std::pair<std::basic_string<char,std::char_traits<char>,std::allocator<char> > const ,boost::program_options::variable_value> > >,1>,1> _Mypair = 0xC7F470F8E0
+			<user defined> value_compare = 0x5D8FF8E0
+		std::set<std::basic_string<char,std::char_traits<char>,std::allocator<char> >,std::less<std::basic_string<char,std::char_traits<char>,std::allocator<char> > >,std::allocator<std::basic_string<char,std::char_traits<char>,std::allocator<char> > > > m_final
+			std::_Tree<std::_Tset_traits<std::basic_string<char,std::char_traits<char>,std::allocator<char> >,std::less<std::basic_string<char,std::char_traits<char>,std::allocator<char> > >,std::allocator<std::basic_string<char,std::char_traits<char>,std::allocator<char> > >,0> >
+				std::_Compressed_pair<std::less<std::basic_string<char,std::char_traits<char>,std::allocator<char> > >,std::_Compressed_pair<std::allocator<std::_Tree_node<std::basic_string<char,std::char_traits<char>,std::allocator<char> >,void *> >,std::_Tree_val<std::_Tree_simple_types<std::basic_string<char,std::char_traits<char>,std::allocator<char> > > >,1>,1> _Mypair = 0xC7F470F8F0
+		std::map<std::basic_string<char,std::char_traits<char>,std::allocator<char> >,std::basic_string<char,std::char_traits<char>,std::allocator<char> >,std::less<std::basic_string<char,std::char_traits<char>,std::allocator<char> > >,std::allocator<std::pair<std::basic_string<char,std::char_traits<char>,std::allocator<char> > const ,std::basic_string<char,std::char_traits<char>,std::allocator<char> > > > > m_required
+			std::_Tree<std::_Tmap_traits<std::basic_string<char,std::char_traits<char>,std::allocator<char> >,std::basic_string<char,std::char_traits<char>,std::allocator<char> >,std::less<std::basic_string<char,std::char_traits<char>,std::allocator<char> > >,std::allocator<std::pair<std::basic_string<char,std::char_traits<char>,std::allocator<char> > const ,std::basic_string<char,std::char_traits<char>,std::allocator<char> > > >,0> >
+				<user defined> value_compare = 0xC7F470F900
+				std::_Compressed_pair<std::less<std::basic_string<char,std::char_traits<char>,std::allocator<char> > >,std::_Compressed_pair<std::allocator<std::_Tree_node<std::pair<std::basic_string<char,std::char_traits<char>,std::allocator<char> > const ,std::basic_string<char,std::char_traits<char>,std::allocator<char> > >,void *> >,std::_Tree_val<std::_Tree_simple_types<std::pair<std::basic_string<char,std::char_traits<char>,std::allocator<char> > const ,std::basic_string<char,std::char_traits<char>,std::allocator<char> > > > >,1>,1> _Mypair = 0xC7F470F900
+			<user defined> value_compare = 0xC7F470F900
+	Local std::shared_ptr<FreezeDetector> freezeDetector
+		std::_Ptr_base<FreezeDetector>
+			FreezeDetector* _Ptr = NULL
+			std::_Ref_count_base* _Rep = NULL
+	Local std::shared_ptr<void> sScriptMgrHandle
+		std::_Ptr_base<void>
+			void* _Ptr = NULL
+			std::_Ref_count_base* _Rep = 0x1C95D98F3B0
+				unsigned long _Uses = 0x1
+				unsigned long _Weaks = 0x1
+	Local std::shared_ptr<void> sScriptMgrHandle
+		std::_Ptr_base<void>
+			void* _Ptr = 0x7FF723B5C340
+			std::_Ref_count_base* _Rep = 0xC7F470FA80
+				unsigned long _Uses = 0x0
+				unsigned long _Weaks = 0x0
+	Local std::optional<unsigned int> newTimerResolution
+		std::_Optional_construct_base<unsigned int>
+			std::_Optional_destruct_base<unsigned int,1>
+				unsigned int _Value = 0x1
+				bool _Has_value = 0x1
+	Local std::shared_ptr<Acore::Asio::IoContext> ioContext
+		std::_Ptr_base<Acore::Asio::IoContext>
+			Acore::Asio::IoContext* _Ptr = 0x1C95D93C580
+				boost::asio::io_context _impl = 0x1C95D93C580
+			std::_Ref_count_base* _Rep = 0x1C95D93C570
+				unsigned long _Uses = 0x4
+				unsigned long _Weaks = 0x1
+	Local std::shared_ptr<std::thread> cliThread
+		std::_Ptr_base<std::thread>
+			std::thread* _Ptr = <Unable to read memory>
+			std::_Ref_count_base* _Rep = <Unable to read memory>
+	Local std::string configService = ""
+	Local std::shared_ptr<void> sWorldSocketMgrHandle
+		std::_Ptr_base<void>
+			void* _Ptr = NULL
+			std::_Ref_count_base* _Rep = 0x1C9240CA1E0
+				unsigned long _Uses = 0x1
+				unsigned long _Weaks = 0x1
+	Local std::shared_ptr<void> dbHandle
+		std::_Ptr_base<void>
+			void* _Ptr = NULL
+			std::_Ref_count_base* _Rep = 0x1C95FA5D840
+				unsigned long _Uses = 0x1
+				unsigned long _Weaks = 0x1
+	Local std::shared_ptr<void> mapManagementHandle
+		std::_Ptr_base<void>
+			void* _Ptr = NULL
+			std::_Ref_count_base* _Rep = 0x1C9240D9CA0
+				unsigned long _Uses = 0x1
+				unsigned long _Weaks = 0x1
+	Local std::string worldListener = "0.0.0.0"
+	Local std::shared_ptr<void> opensslHandle
+		std::_Ptr_base<void>
+			void* _Ptr = NULL
+			std::_Ref_count_base* _Rep = 0x1C95D95DC60
+				unsigned long _Uses = 0x1
+				unsigned long _Weaks = 0x1
+	Local BigNumber seed
+		bignum_st* _bn = 0x1C95D95DEA0
+	Local std::shared_ptr<std::vector<std::thread,std::allocator<std::thread> > > threadPool
+		std::_Ptr_base<std::vector<std::thread,std::allocator<std::thread> > >
+			std::vector<std::thread,std::allocator<std::thread> >* _Ptr = 0x1C95D98F790
+				_Reallocation_guard2
+					std::allocator<std::thread>& _Al = 0x1C95D9878A0
+					std::thread* _New_begin = 0x1C95D9878C0
+					unsigned int _New_capacity = 0x1C95D9878C0
+					std::thread* _Constructed_first = 0x88017000A3F7144A
+					std::thread* _Constructed_last = 0x1C95F93A5A0
+				<user defined> _Vaporization_guard = 0x5D9878A0
+				std::_Compressed_pair<std::allocator<std::thread>,std::_Vector_val<std::_Simple_types<std::thread> >,1> _Mypair = 0x1C95D98F790
+			std::_Ref_count_base* _Rep = 0x1C95D9880E0
+				unsigned long _Uses = 0x1
+				unsigned long _Weaks = 0x1
+	Local std::shared_ptr<void> sMetricHandle
+		std::_Ptr_base<void>
+			void* _Ptr = NULL
+			std::_Ref_count_base* _Rep = 0x1C95F9F8B00
+				unsigned long _Uses = 0x1
+				unsigned long _Weaks = 0x1
+	Local timecaps_tag timeResolutionLimits
+		unsigned int wPeriodMin = 0x0 <Unable to read memory>
+		unsigned int wPeriodMax = 0x4 <Unable to read memory>
+	Local std::exception& e = 0xC7F470F9D8
+		__std_exception_data _Data
+			char* _What = NULL
+			bool _DoFree = 0x40
+	Local unsigned int pid = 0x0 <Unable to read memory>
+	Local int i = 0x0 <Unable to read memory>
+	Local int coreStuckTime = 0xC7F470F844
+
+00007FF72377C13F  000000C7F470FB90  __scrt_common_main_seh+10F  D:\a\_work\1\s\src\vctools\crt\vcstartup\src\startup\exe_common.inl line 288
+	Local bool has_cctor = 0xC7F470FB80
+	Local int main_result = 0x0 <Unable to read memory>
+	Local <user defined>** tls_init_callback = <Unable to read memory>
+	Local bool is_nested = 0x0 <Unable to read memory>
+	Local <user defined>** tls_dtor_callback = <Unable to read memory>
+	Local __scrt_native_startup_state __scrt_current_native_startup_state = 0x0 <Unable to read memory>
+
+00007FFC4ED4E957  000000C7F470FBC0  BaseThreadInitThunk+17
+
+00007FFC4FD2427C  000000C7F470FC10  RtlUserThreadStart+2C
+
+
+Call stack:
+Address   Frame     Function      SourceFile
+00007FFC4FE81DC4  000000C7F4DFF6B0  NtRemoveIoCompletion+14
+
+00007FFC4D2052CC  000000C7F4DFF710  GetQueuedCompletionStatus+6C
+
+00007FF72214972E  000000C7F4DFF7F0  boost::asio::detail::win_iocp_io_context::do_one+26E  H:\boost_1_81_0\boost\asio\detail\impl\win_iocp_io_context.ipp line 434
+	Parameter unsigned long msec = 0xC7F4DFF808
+	Parameter boost::asio::detail::win_iocp_thread_info& this_thread = 0xC7F4DFF840
+		boost::asio::detail::thread_info_base
+			void*[10] reusable_memory_
+				[0] = NULL
+				[1] = NULL
+				[2] = NULL
+				[3] = NULL
+				[4] = NULL
+				[5] = NULL
+				[6] = NULL
+				[7] = NULL
+				[8] = NULL
+				[9] = NULL
+			int has_pending_exception_ = 0x0
+			std::exception_ptr pending_exception_
+				void* _Data1 = NULL
+				void* _Data2 = NULL
+	Local unsigned long last_error = 0x0 <Unable to read memory>
+	Local int ok = 0x0 <Unable to read memory>
+	Local unsigned int completion_key = 0xC7F4DFF778
+	Local _OVERLAPPED* overlapped = NULL
+	Local unsigned long bytes_transferred = 0xC7F4DFF800
+	Local boost::asio::detail::scoped_lock<boost::asio::detail::win_mutex> lock
+		boost::asio::detail::win_mutex& mutex_ = 0x3
+			_RTL_CRITICAL_SECTION crit_section_
+				_RTL_CRITICAL_SECTION_DEBUG* DebugInfo = <Unable to read memory>
+				long LockCount = 0xB <Unable to read memory>
+				long RecursionCount = 0xF <Unable to read memory>
+				void* OwningThread = <Unable to read memory>
+				void* LockSemaphore = <Unable to read memory>
+				unsigned int SpinCount = 0x23 <Unable to read memory>
+		bool locked_ = 0x38
+	Local boost::asio::detail::op_queue<boost::asio::detail::win_iocp_operation> ops
+		boost::asio::detail::win_iocp_operation* front_ = 0xC0
+			_OVERLAPPED
+				unsigned int Internal = 0xC0 <Unable to read memory>
+				unsigned int InternalHigh = 0xC8 <Unable to read memory>
+				unsigned long Offset = 0xD0 <Unable to read memory>
+				unsigned long OffsetHigh = 0xD4 <Unable to read memory>
+				void* Pointer = <Unable to read memory>
+				void* hEvent = <Unable to read memory>
+			boost::asio::detail::win_iocp_operation* next_ = <Unable to read memory>
+			<user defined>* func_ = <Unable to read memory>
+			long ready_ = 0xF0 <Unable to read memory>
+		boost::asio::detail::win_iocp_operation* back_ = 0x7FFC4D252676
+			_OVERLAPPED
+				unsigned int Internal = 0x4801B00000441F0F
+				unsigned int InternalHigh = 0x246C8B4830245C8B
+				unsigned long Offset = 0x748B4838
+				unsigned long OffsetHigh = 0x8B484024
+				void* Pointer = 0x8B484024748B4838
+				void* hEvent = 0x4120C4834848247C
+			boost::asio::detail::win_iocp_operation* next_ = 0x15FF48CD8BCCC35E
+				_OVERLAPPED
+					unsigned int Internal = 0x15FF48CD8BCCC35E <Unable to read memory>
+					unsigned int InternalHigh = 0x15FF48CD8BCCC366 <Unable to read memory>
+					unsigned long Offset = 0x15FF48CD8BCCC36E <Unable to read memory>
+					unsigned long OffsetHigh = 0x15FF48CD8BCCC372 <Unable to read memory>
+					void* Pointer = <Unable to read memory>
+					void* hEvent = <Unable to read memory>
+				boost::asio::detail::win_iocp_operation* next_ = <Unable to read memory>
+				<user defined>* func_ = <Unable to read memory>
+				long ready_ = 0x15FF48CD8BCCC38E <Unable to read memory>
+			* func_ = 0x441F0F00212F2E
+				<user defined> = 0x441F0F00212F2E <Unable to read memory>
+				<user defined> = 0x441F0F00212F2E <Unable to read memory>
+				<user defined> = 0x441F0F00212F2E <Unable to read memory>
+				unsigned int = 0x441F0F00212F2E <Unable to read memory>
+			long ready_ = 0xEBC03200
+	Local boost::system::error_code result_ec
+		data
+			int val_ = 0x3
+			boost::system::error_category* cat_ = 0x7FFC4D1E82DF
+				unsigned int id_ = 0xCCCCCCCCCCCCC328
+				unsigned int[32] stdcat_
+					[0] = 0xCC
+					[1] = 0x48
+					[2] = 0x89
+					[3] = 0x5C
+					[4] = 0x24
+					[5] = 0x8
+					[6] = 0x55
+					[7] = 0x56
+					[8] = 0x57
+					[9] = 0x41
+				void* stdcat_align_ = 0x565508245C8948CC
+				std::atomic<unsigned int> sc_init_ = 0xDB3300DF
+		boost::system::error_code::data d1_
+			int val_ = 0x3
+			<user defined> cat_ = 0x7FFC4D1E82DF
+		unsigned int[16] d2_
+			[0] = 0x3
+			[1] = 0x0
+			[2] = 0x0
+			[3] = 0x0
+			[4] = 0x0
+			[5] = 0x0
+			[6] = 0x0
+			[7] = 0x0
+			[8] = 0xDF
+			[9] = 0x82
+		unsigned int lc_flags_ = 0x7FFC4D570480
+	Local boost::asio::detail::win_iocp_io_context::work_finished_on_block_exit on_exit
+		boost::asio::detail::win_iocp_io_context* io_context_ = <Unable to read memory>
+
+00007FF7221521FE  000000C7F4DFF8B0  boost::asio::detail::win_iocp_io_context::run+DE  H:\boost_1_81_0\boost\asio\detail\impl\win_iocp_io_context.ipp line 204
+	Local boost::asio::detail::call_stack<boost::asio::detail::thread_context,boost::asio::detail::thread_info_base>::context ctx
+		boost::asio::detail::thread_context* key_ = 0x1C95D8BF538
+		boost::asio::detail::thread_info_base* value_ = 0xC7F4DFF840
+			void*[10] reusable_memory_
+				[0] = NULL
+				[1] = NULL
+				[2] = NULL
+				[3] = NULL
+				[4] = NULL
+				[5] = NULL
+				[6] = NULL
+				[7] = NULL
+				[8] = NULL
+				[9] = NULL
+			int has_pending_exception_ = 0x0
+			std::exception_ptr pending_exception_
+				void* _Data1 = NULL
+				void* _Data2 = NULL
+		boost::asio::detail::call_stack<boost::asio::detail::thread_context,boost::asio::detail::thread_info_base>::context* next_ = NULL
+	Local boost::asio::detail::win_iocp_thread_info this_thread
+		boost::asio::detail::thread_info_base
+			void*[10] reusable_memory_
+				[0] = NULL
+				[1] = NULL
+				[2] = NULL
+				[3] = NULL
+				[4] = NULL
+				[5] = NULL
+				[6] = NULL
+				[7] = NULL
+				[8] = NULL
+				[9] = NULL
+			int has_pending_exception_ = 0x0
+			std::exception_ptr pending_exception_
+				void* _Data1 = NULL
+				void* _Data2 = NULL
+
+00007FF722152043  000000C7F4DFF910  Acore::Asio::IoContext::run+23  H:\WOW MU SERVER PROJECT\SERVER\azerothcore-wotlk\src\common\Asio\IoContext.h line 38
+	Local Acore::Asio::IoContext* this = <Unable to read memory>
+
+00007FF72211E0FA  000000C7F4DFF940  std::thread::_Invoke<std::tuple<`main'::`42'::<lambda_6> >,0>+1A  C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\include\thread line 61
+
+00007FFC4C7537B0  000000C7F4DFF970  wcsrchr+150
+
+00007FFC4ED4E957  000000C7F4DFF9A0  BaseThreadInitThunk+17
+
+00007FFC4FD2427C  000000C7F4DFF9F0  RtlUserThreadStart+2C
+
+
+Call stack:
+Address   Frame     Function      SourceFile
+00007FFC4FE81DC4  000000C7F4EFF650  NtRemoveIoCompletion+14
+
+00007FFC4D2052CC  000000C7F4EFF6B0  GetQueuedCompletionStatus+6C
+
+00007FF72214972E  000000C7F4EFF790  boost::asio::detail::win_iocp_io_context::do_one+26E  H:\boost_1_81_0\boost\asio\detail\impl\win_iocp_io_context.ipp line 434
+	Parameter unsigned long msec = 0xC7F4EFF7A8
+	Parameter boost::asio::detail::win_iocp_thread_info& this_thread = 0xC7F4EFF7E0
+		boost::asio::detail::thread_info_base
+			void*[10] reusable_memory_
+				[0] = NULL
+				[1] = NULL
+				[2] = NULL
+				[3] = NULL
+				[4] = NULL
+				[5] = NULL
+				[6] = NULL
+				[7] = NULL
+				[8] = NULL
+				[9] = NULL
+			int has_pending_exception_ = 0x0
+			std::exception_ptr pending_exception_
+				void* _Data1 = NULL
+				void* _Data2 = NULL
+	Local unsigned long last_error = 0x0 <Unable to read memory>
+	Local int ok = 0x0 <Unable to read memory>
+	Local unsigned int completion_key = 0xC7F4EFF718
+	Local _OVERLAPPED* overlapped = NULL
+	Local unsigned long bytes_transferred = 0xC7F4EFF7A0
+	Local boost::asio::detail::scoped_lock<boost::asio::detail::win_mutex> lock
+		boost::asio::detail::win_mutex& mutex_ = NULL
+		bool locked_ = 0x0
+	Local boost::asio::detail::op_queue<boost::asio::detail::win_iocp_operation> ops
+		boost::asio::detail::win_iocp_operation* front_ = NULL
+		boost::asio::detail::win_iocp_operation* back_ = NULL
+	Local boost::system::error_code result_ec
+		data
+			int val_ = 0x0
+			boost::system::error_category* cat_ = NULL
+		boost::system::error_code::data d1_
+			int val_ = 0x0
+			<user defined> cat_ = 0x0
+		unsigned int[16] d2_
+			[0] = 0x0
+			[1] = 0x0
+			[2] = 0x0
+			[3] = 0x0
+			[4] = 0x0
+			[5] = 0x0
+			[6] = 0x0
+			[7] = 0x0
+			[8] = 0x0
+			[9] = 0x0
+		unsigned int lc_flags_ = 0x0
+	Local boost::asio::detail::win_iocp_io_context::work_finished_on_block_exit on_exit
+		boost::asio::detail::win_iocp_io_context* io_context_ = <Unable to read memory>
+
+00007FF7221521FE  000000C7F4EFF850  boost::asio::detail::win_iocp_io_context::run+DE  H:\boost_1_81_0\boost\asio\detail\impl\win_iocp_io_context.ipp line 204
+	Local boost::asio::detail::call_stack<boost::asio::detail::thread_context,boost::asio::detail::thread_info_base>::context ctx
+		boost::asio::detail::thread_context* key_ = 0x1C95D8BF538
+		boost::asio::detail::thread_info_base* value_ = 0xC7F4EFF7E0
+			void*[10] reusable_memory_
+				[0] = NULL
+				[1] = NULL
+				[2] = NULL
+				[3] = NULL
+				[4] = NULL
+				[5] = NULL
+				[6] = NULL
+				[7] = NULL
+				[8] = NULL
+				[9] = NULL
+			int has_pending_exception_ = 0x0
+			std::exception_ptr pending_exception_
+				void* _Data1 = NULL
+				void* _Data2 = NULL
+		boost::asio::detail::call_stack<boost::asio::detail::thread_context,boost::asio::detail::thread_info_base>::context* next_ = NULL
+	Local boost::asio::detail::win_iocp_thread_info this_thread
+		boost::asio::detail::thread_info_base
+			void*[10] reusable_memory_
+				[0] = NULL
+				[1] = NULL
+				[2] = NULL
+				[3] = NULL
+				[4] = NULL
+				[5] = NULL
+				[6] = NULL
+				[7] = NULL
+				[8] = NULL
+				[9] = NULL
+			int has_pending_exception_ = 0x0
+			std::exception_ptr pending_exception_
+				void* _Data1 = NULL
+				void* _Data2 = NULL
+
+00007FF722152043  000000C7F4EFF8B0  Acore::Asio::IoContext::run+23  H:\WOW MU SERVER PROJECT\SERVER\azerothcore-wotlk\src\common\Asio\IoContext.h line 38
+	Local Acore::Asio::IoContext* this = <Unable to read memory>
+
+00007FF72211E0FA  000000C7F4EFF8E0  std::thread::_Invoke<std::tuple<`main'::`42'::<lambda_6> >,0>+1A  C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\include\thread line 61
+
+00007FFC4C7537B0  000000C7F4EFF910  wcsrchr+150
+
+00007FFC4ED4E957  000000C7F4EFF940  BaseThreadInitThunk+17
+
+00007FFC4FD2427C  000000C7F4EFF990  RtlUserThreadStart+2C
+
+
+Call stack:
+Address   Frame     Function      SourceFile
+00007FFC4FE858F4  000000C7F4FFFCC0  NtWaitForAlertByThreadId+14
+
+00007FFC4FD6A08E  000000C7F4FFFD60  RtlSleepConditionVariableSRW+1DE
+
+00007FFC4D204FC8  000000C7F4FFFDA0  SleepConditionVariableSRW+38
+
+00007FFBA8F3765A  000000C7F4FFFDD0  _Cnd_wait+2A
+
+00007FF7235C6379  000000C7F4FFFE10  DatabaseWorker::WorkerThread+89  H:\WOW MU SERVER PROJECT\SERVER\azerothcore-wotlk\src\server\database\Database\DatabaseWorker.cpp line 43
+
+00007FF7235C5E2F  000000C7F4FFFE40  std::thread::_Invoke<std::tuple<void (__cdecl DatabaseWorker::*)(void),DatabaseWorker *>,0,1>+F  C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\include\thread line 61
+
+00007FFC4C7537B0  000000C7F4FFFE70  wcsrchr+150
+
+00007FFC4ED4E957  000000C7F4FFFEA0  BaseThreadInitThunk+17
+
+00007FFC4FD2427C  000000C7F4FFFEF0  RtlUserThreadStart+2C
+
+
+Call stack:
+Address   Frame     Function      SourceFile
+00007FFC4FE858F4  000000C7F50FFA70  NtWaitForAlertByThreadId+14
+
+00007FFC4FD6A08E  000000C7F50FFB10  RtlSleepConditionVariableSRW+1DE
+
+00007FFC4D204FC8  000000C7F50FFB50  SleepConditionVariableSRW+38
+
+00007FFBA8F3765A  000000C7F50FFB80  _Cnd_wait+2A
+
+00007FF7235C6379  000000C7F50FFBC0  DatabaseWorker::WorkerThread+89  H:\WOW MU SERVER PROJECT\SERVER\azerothcore-wotlk\src\server\database\Database\DatabaseWorker.cpp line 43
+
+00007FF7235C5E2F  000000C7F50FFBF0  std::thread::_Invoke<std::tuple<void (__cdecl DatabaseWorker::*)(void),DatabaseWorker *>,0,1>+F  C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\include\thread line 61
+
+00007FFC4C7537B0  000000C7F50FFC20  wcsrchr+150
+
+00007FFC4ED4E957  000000C7F50FFC50  BaseThreadInitThunk+17
+
+00007FFC4FD2427C  000000C7F50FFCA0  RtlUserThreadStart+2C
+
+
+Call stack:
+Address   Frame     Function      SourceFile
+00007FFC4FE858F4  000000C7F51FFD80  NtWaitForAlertByThreadId+14
+
+00007FFC4FD6A08E  000000C7F51FFE20  RtlSleepConditionVariableSRW+1DE
+
+00007FFC4D204FC8  000000C7F51FFE60  SleepConditionVariableSRW+38
+
+00007FFBA8F3765A  000000C7F51FFE90  _Cnd_wait+2A
+
+00007FF7235C6379  000000C7F51FFED0  DatabaseWorker::WorkerThread+89  H:\WOW MU SERVER PROJECT\SERVER\azerothcore-wotlk\src\server\database\Database\DatabaseWorker.cpp line 43
+
+00007FF7235C5E2F  000000C7F51FFF00  std::thread::_Invoke<std::tuple<void (__cdecl DatabaseWorker::*)(void),DatabaseWorker *>,0,1>+F  C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\include\thread line 61
+
+00007FFC4C7537B0  000000C7F51FFF30  wcsrchr+150
+
+00007FFC4ED4E957  000000C7F51FFF60  BaseThreadInitThunk+17
+
+00007FFC4FD2427C  000000C7F51FFFB0  RtlUserThreadStart+2C
+
+
+Call stack:
+Address   Frame     Function      SourceFile
+00007FFC4FE81D24  000000C7F52FFCA0  NtWaitForSingleObject+14
+
+00007FFC4D1FE40F  000000C7F52FFD40  WaitForSingleObjectEx+AF
+
+00007FF722151FD3  000000C7F52FFD70  boost::asio::detail::win_thread::func<boost::asio::detail::win_iocp_io_context::timer_thread_function>::run+33  H:\boost_1_81_0\boost\asio\detail\win_thread.hpp line 122
+
+00007FF722155095  000000C7F52FFDA0  boost::asio::detail::win_thread_function+25  H:\boost_1_81_0\boost\asio\detail\impl\win_thread.ipp line 127
+	Local boost::asio::detail::win_thread::auto_func_base_ptr func
+		boost::asio::detail::win_thread::func_base* ptr = 0x1C95FCD5330
+			void* entry_event_ = 0x334
+			void* exit_event_ = 0x338
+	Local void* exit_event = <Unable to read memory>
+
+00007FFC4C7537B0  000000C7F52FFDD0  wcsrchr+150
+
+00007FFC4ED4E957  000000C7F52FFE00  BaseThreadInitThunk+17
+
+00007FFC4FD2427C  000000C7F52FFE50  RtlUserThreadStart+2C
+
+
+Call stack:
+Address   Frame     Function      SourceFile
+00007FFC4FE82324  000000C7F53FFB50  ZwDelayExecution+14
+
+00007FFC4FDF46D4  000000C7F53FFB80  RtlDelayExecution+34
+
+00007FFC4D23F341  000000C7F53FFC10  SleepEx+91
+
+00007FF722129CE4  000000C7F53FFC40  std::this_thread::sleep_until<std::chrono::steady_clock,std::chrono::duration<__int64,std::ratio<1,1000000000> > >+A4  C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\include\thread line 211
+	Local std::chrono::time_point<std::chrono::steady_clock,std::chrono::duration<__int64,std::ratio<1,1000000000> > > _Now
+		std::chrono::duration<__int64,std::ratio<1,1000000000> > _MyDur
+			int _MyRep = 0x0 <Unable to read memory>
+
+00007FF722129C39  000000C7F53FFC70  std::this_thread::sleep_for<__int64,std::ratio<1,1000> >+19  C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\include\thread line 224
+	Parameter std::chrono::duration<__int64,std::ratio<1,1000> >& _Rel_time = <Unable to read memory>
+
+00007FF723452513  000000C7F53FFCA0  AuctionHouseWorkerThread::Run+33  H:\WOW MU SERVER PROJECT\SERVER\azerothcore-wotlk\src\server\game\AuctionHouse\AuctionHouseSearcher.cpp line 50
+
+00007FF72344C83F  000000C7F53FFCD0  std::thread::_Invoke<std::tuple<void (__cdecl AuctionHouseWorkerThread::*)(void),AuctionHouseWorkerThread *>,0,1>+F  C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\include\thread line 61
+
+00007FFC4C7537B0  000000C7F53FFD00  wcsrchr+150
+
+00007FFC4ED4E957  000000C7F53FFD30  BaseThreadInitThunk+17
+
+00007FFC4FD2427C  000000C7F53FFD80  RtlUserThreadStart+2C
+
+
+Call stack:
+Address   Frame     Function      SourceFile
+00007FFC4FE858F4  000000C7F54FF6E0  NtWaitForAlertByThreadId+14
+
+00007FFC4FD6A08E  000000C7F54FF780  RtlSleepConditionVariableSRW+1DE
+
+00007FFC4D204FC8  000000C7F54FF7C0  SleepConditionVariableSRW+38
+
+00007FFBA8F3765A  000000C7F54FF7F0  _Cnd_wait+2A
+
+00007FF7232760D9  000000C7F54FF830  MapUpdater::WorkerThread+89  H:\WOW MU SERVER PROJECT\SERVER\azerothcore-wotlk\src\server\game\Maps\MapUpdater.cpp line 182
+
+00007FF723274FFF  000000C7F54FF860  std::thread::_Invoke<std::tuple<void (__cdecl MapUpdater::*)(void),MapUpdater *>,0,1>+F  C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\include\thread line 61
+
+00007FFC4C7537B0  000000C7F54FF890  wcsrchr+150
+
+00007FFC4ED4E957  000000C7F54FF8C0  BaseThreadInitThunk+17
+
+00007FFC4FD2427C  000000C7F54FF910  RtlUserThreadStart+2C
+
+
+Call stack:
+Address   Frame     Function      SourceFile
+00007FFC4FE81D24  000000C7F55FFAE0  NtWaitForSingleObject+14
+
+00007FFC4D1FE40F  000000C7F55FFB80  WaitForSingleObjectEx+AF
+
+00007FF722151FD3  000000C7F55FFBB0  boost::asio::detail::win_thread::func<boost::asio::detail::win_iocp_io_context::timer_thread_function>::run+33  H:\boost_1_81_0\boost\asio\detail\win_thread.hpp line 122
+
+00007FF722155095  000000C7F55FFBE0  boost::asio::detail::win_thread_function+25  H:\boost_1_81_0\boost\asio\detail\impl\win_thread.ipp line 127
+	Local boost::asio::detail::win_thread::auto_func_base_ptr func
+		boost::asio::detail::win_thread::func_base* ptr = 0x1C9240B5030
+			void* entry_event_ = 0x34C
+			void* exit_event_ = 0x350
+	Local void* exit_event = <Unable to read memory>
+
+00007FFC4C7537B0  000000C7F55FFC10  wcsrchr+150
+
+00007FFC4ED4E957  000000C7F55FFC40  BaseThreadInitThunk+17
+
+00007FFC4FD2427C  000000C7F55FFC90  RtlUserThreadStart+2C
+
+
+Call stack:
+Address   Frame     Function      SourceFile
+00007FFC4FE81DC4  000000C7F56FF800  NtRemoveIoCompletion+14
+
+00007FFC4D2052CC  000000C7F56FF860  GetQueuedCompletionStatus+6C
+
+00007FF72214972E  000000C7F56FF940  boost::asio::detail::win_iocp_io_context::do_one+26E  H:\boost_1_81_0\boost\asio\detail\impl\win_iocp_io_context.ipp line 434
+	Parameter unsigned long msec = 0xC7F56FF958
+	Parameter boost::asio::detail::win_iocp_thread_info& this_thread = 0xC7F56FF990
+		boost::asio::detail::thread_info_base
+			void*[10] reusable_memory_
+				[0] = NULL
+				[1] = NULL
+				[2] = NULL
+				[3] = NULL
+				[4] = NULL
+				[5] = NULL
+				[6] = NULL
+				[7] = NULL
+				[8] = NULL
+				[9] = NULL
+			int has_pending_exception_ = 0x0
+			std::exception_ptr pending_exception_
+				void* _Data1 = NULL
+				void* _Data2 = NULL
+	Local unsigned long last_error = 0x0 <Unable to read memory>
+	Local int ok = 0x0 <Unable to read memory>
+	Local unsigned int completion_key = 0xC7F56FF8C8
+	Local _OVERLAPPED* overlapped = NULL
+	Local unsigned long bytes_transferred = 0xC7F56FF950
+	Local boost::asio::detail::scoped_lock<boost::asio::detail::win_mutex> lock
+		boost::asio::detail::win_mutex& mutex_ = 0x1C91BD61CF0
+			_RTL_CRITICAL_SECTION crit_section_
+				_RTL_CRITICAL_SECTION_DEBUG* DebugInfo = <Unable to read memory>
+				long LockCount = 0xFFFFFFFF
+				long RecursionCount = 0x0
+				void* OwningThread = NULL
+				void* LockSemaphore = NULL
+				unsigned int SpinCount = 0x20007D0
+		bool locked_ = 0x1
+	Local boost::asio::detail::op_queue<boost::asio::detail::win_iocp_operation> ops
+		boost::asio::detail::win_iocp_operation* front_ = NULL
+		boost::asio::detail::win_iocp_operation* back_ = NULL
+	Local boost::system::error_code result_ec
+		data
+			int val_ = 0x0
+			boost::system::error_category* cat_ = 0x7FF723FE0000
+				unsigned int id_ = 0xB2AB117A257EDFD1
+				unsigned int[32] stdcat_
+					[0] = 0x0
+					[1] = 0x0
+					[2] = 0x0
+					[3] = 0x0
+					[4] = 0x0
+					[5] = 0x0
+					[6] = 0x0
+					[7] = 0x0
+					[8] = 0x0
+					[9] = 0x0
+				void* stdcat_align_ = NULL
+				std::atomic<unsigned int> sc_init_ = 0x0
+		boost::system::error_code::data d1_
+			int val_ = 0x0
+			<user defined> cat_ = 0x7FF723FE0000
+		unsigned int[16] d2_
+			[0] = 0x0
+			[1] = 0x0
+			[2] = 0x0
+			[3] = 0x0
+			[4] = 0x0
+			[5] = 0x0
+			[6] = 0x0
+			[7] = 0x0
+			[8] = 0x0
+			[9] = 0x0
+		unsigned int lc_flags_ = 0x2
+	Local boost::asio::detail::win_iocp_io_context::work_finished_on_block_exit on_exit
+		boost::asio::detail::win_iocp_io_context* io_context_ = <Unable to read memory>
+
+00007FF722152234  000000C7F56FFA00  boost::asio::detail::win_iocp_io_context::run+114  H:\boost_1_81_0\boost\asio\detail\impl\win_iocp_io_context.ipp line 204
+	Local boost::asio::detail::call_stack<boost::asio::detail::thread_context,boost::asio::detail::thread_info_base>::context ctx
+		boost::asio::detail::thread_context* key_ = 0x1C91BD61CB8
+		boost::asio::detail::thread_info_base* value_ = 0xC7F56FF990
+			void*[10] reusable_memory_
+				[0] = NULL
+				[1] = NULL
+				[2] = NULL
+				[3] = NULL
+				[4] = NULL
+				[5] = NULL
+				[6] = NULL
+				[7] = NULL
+				[8] = NULL
+				[9] = NULL
+			int has_pending_exception_ = 0x0
+			std::exception_ptr pending_exception_
+				void* _Data1 = NULL
+				void* _Data2 = NULL
+		boost::asio::detail::call_stack<boost::asio::detail::thread_context,boost::asio::detail::thread_info_base>::context* next_ = NULL
+	Local boost::asio::detail::win_iocp_thread_info this_thread
+		boost::asio::detail::thread_info_base
+			void*[10] reusable_memory_
+				[0] = NULL
+				[1] = NULL
+				[2] = NULL
+				[3] = NULL
+				[4] = NULL
+				[5] = NULL
+				[6] = NULL
+				[7] = NULL
+				[8] = NULL
+				[9] = NULL
+			int has_pending_exception_ = 0x0
+			std::exception_ptr pending_exception_
+				void* _Data1 = NULL
+				void* _Data2 = NULL
+
+00007FF722B32D8C  000000C7F56FFAE0  NetworkThread<WorldSocket>::Run+31C  H:\WOW MU SERVER PROJECT\SERVER\azerothcore-wotlk\src\server\shared\Network\NetworkThread.h line 184
+
+00007FF722B2A3C1  000000C7F56FFB10  std::thread::_Invoke<std::tuple<`NetworkThread<WorldSocket>::Start'::`2'::<lambda_1> >,0>+11  C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\include\thread line 61
+
+00007FFC4C7537B0  000000C7F56FFB40  wcsrchr+150
+
+00007FFC4ED4E957  000000C7F56FFB70  BaseThreadInitThunk+17
+
+00007FFC4FD2427C  000000C7F56FFBC0  RtlUserThreadStart+2C
+
+
+Call stack:
+Address   Frame     Function      SourceFile
+00007FFC4FE85954  000000C7F4AFF650  NtWaitForWorkViaWorkerFactory+14
+
+00007FFC4FD43C4E  000000C7F4AFF9B0  RtlSetThreadSubProcessTag+1AEE
+
+00007FFC4ED4E957  000000C7F4AFF9E0  BaseThreadInitThunk+17
+
+00007FFC4FD2427C  000000C7F4AFFA30  RtlUserThreadStart+2C
+
+
+Call stack:
+Address   Frame     Function      SourceFile
+00007FFC4FE85954  000000C7F4BFFAD0  NtWaitForWorkViaWorkerFactory+14
+
+00007FFC4FD43C4E  000000C7F4BFFE30  RtlSetThreadSubProcessTag+1AEE
+
+00007FFC4ED4E957  000000C7F4BFFE60  BaseThreadInitThunk+17
+
+00007FFC4FD2427C  000000C7F4BFFEB0  RtlUserThreadStart+2C
+
+

@@ -1,0 +1,8 @@
+## Interface: 30300
+## Title: MU Stats Panel
+## Notes: MU Online stat system UI
+## Author: MUCore
+## Version: 40
+## SavedVariables: MUStatsDB
+
+MUStats.lua
